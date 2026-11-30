@@ -1,0 +1,2813 @@
+{
+  "schemaVersion": 11,
+  "sourcePdf": "Al-Marina_Tables-Brochure-5.pdf",
+  "sourcePage": 3,
+  "sourcePlotsSha256": "680e286a6331a2887e115d4671f8f167929fd2d65846c8d589b47033de85744b",
+  "coordinateSystem": "Original brochure page points, top-left origin; identical to plots.json",
+  "symbols": [
+    {
+      "id": "service-symbol-495",
+      "sourceCurveIndex": 495,
+      "neighborLots": [
+        447,
+        448
+      ],
+      "points": [
+        [
+          708.3509,
+          313.5397
+        ],
+        [
+          708.3659,
+          314.8517
+        ],
+        [
+          710.4329,
+          314.8387
+        ],
+        [
+          710.4249,
+          313.5267
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          708.3509,
+          313.5397
+        ],
+        [
+          708.3659,
+          314.8517
+        ],
+        [
+          710.4329,
+          314.8387
+        ],
+        [
+          710.4249,
+          313.5267
+        ],
+        [
+          709.3829,
+          314.8447
+        ],
+        [
+          708.3509,
+          313.5397
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          709.4,
+          314.845
+        ],
+        "restoredSharedCorner": [
+          709.40349,
+          313.533102
+        ],
+        "moves": [
+          {
+            "lot": 447,
+            "removedSourceVertices": [
+              {
+                "index": 10,
+                "point": [
+                  709.4,
+                  314.845
+                ]
+              },
+              {
+                "index": 11,
+                "point": [
+                  709.4,
+                  314.823
+                ]
+              },
+              {
+                "index": 12,
+                "point": [
+                  709.403,
+                  313.52
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              709.40349,
+              313.533102
+            ]
+          },
+          {
+            "lot": 448,
+            "removedSourceVertices": [
+              {
+                "index": 11,
+                "point": [
+                  709.403,
+                  313.52
+                ]
+              },
+              {
+                "index": 12,
+                "point": [
+                  709.4,
+                  314.823
+                ]
+              },
+              {
+                "index": 13,
+                "point": [
+                  709.4,
+                  314.845
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              709.40349,
+              313.533102
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 447,
+            "area": -0.044077742990339175
+          },
+          {
+            "lot": 448,
+            "area": -0.04118701598781627
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-496",
+      "sourceCurveIndex": 496,
+      "neighborLots": [
+        423,
+        424
+      ],
+      "points": [
+        [
+          710.2664,
+          356.1559
+        ],
+        [
+          710.2514,
+          354.8439
+        ],
+        [
+          708.1844,
+          354.8569
+        ],
+        [
+          708.1924,
+          356.1689
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          710.2664,
+          356.1559
+        ],
+        [
+          710.2514,
+          354.8439
+        ],
+        [
+          708.1844,
+          354.8569
+        ],
+        [
+          708.1924,
+          356.1689
+        ],
+        [
+          709.2344,
+          354.8509
+        ],
+        [
+          710.2664,
+          356.1559
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          709.23,
+          354.85
+        ],
+        "restoredSharedCorner": [
+          709.290131,
+          356.162019
+        ],
+        "moves": [
+          {
+            "lot": 423,
+            "removedSourceVertices": [
+              {
+                "index": 5,
+                "point": [
+                  709.23,
+                  354.85
+                ]
+              },
+              {
+                "index": 6,
+                "point": [
+                  709.23,
+                  354.857
+                ]
+              },
+              {
+                "index": 7,
+                "point": [
+                  709.285,
+                  356.062
+                ]
+              },
+              {
+                "index": 8,
+                "point": [
+                  709.29,
+                  356.163
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              709.290131,
+              356.162019
+            ]
+          },
+          {
+            "lot": 424,
+            "removedSourceVertices": [
+              {
+                "index": 7,
+                "point": [
+                  708.192,
+                  356.162
+                ]
+              },
+              {
+                "index": 8,
+                "point": [
+                  709.23,
+                  354.85
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              709.290131,
+              356.162019
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 423,
+            "area": -0.0013993695029057562
+          },
+          {
+            "lot": 424,
+            "area": 0.7198388539836742
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-497",
+      "sourceCurveIndex": 497,
+      "neighborLots": [
+        288,
+        289
+      ],
+      "points": [
+        [
+          808.0618,
+          412.4782
+        ],
+        [
+          808.3768,
+          411.2052
+        ],
+        [
+          806.3718,
+          410.6982
+        ],
+        [
+          806.0508,
+          411.9702
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          808.0618,
+          412.4782
+        ],
+        [
+          808.3768,
+          411.2052
+        ],
+        [
+          806.3718,
+          410.6982
+        ],
+        [
+          806.0508,
+          411.9702
+        ],
+        [
+          807.3898,
+          410.9562
+        ],
+        [
+          808.0618,
+          412.4782
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          806.916,
+          412.221
+        ],
+        "restoredSharedCorner": [
+          806.92472,
+          412.190961
+        ],
+        "moves": [
+          {
+            "lot": 288,
+            "removedSourceVertices": [
+              {
+                "index": 4,
+                "point": [
+                  806.916,
+                  412.221
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              806.92472,
+              412.190961
+            ]
+          },
+          {
+            "lot": 289,
+            "removedSourceVertices": [
+              {
+                "index": 4,
+                "point": [
+                  806.916,
+                  412.221
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              806.92472,
+              412.190961
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 288,
+            "area": -0.15348104748409241
+          },
+          {
+            "lot": 289,
+            "area": -0.152340490516508
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-498",
+      "sourceCurveIndex": 498,
+      "neighborLots": [
+        280,
+        281
+      ],
+      "points": [
+        [
+          886.8924,
+          405.8756
+        ],
+        [
+          887.2004,
+          407.1496
+        ],
+        [
+          889.2124,
+          406.6746
+        ],
+        [
+          888.9114,
+          405.3976
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          886.8924,
+          405.8756
+        ],
+        [
+          887.2004,
+          407.1496
+        ],
+        [
+          889.2124,
+          406.6746
+        ],
+        [
+          888.9114,
+          405.3976
+        ],
+        [
+          888.1914,
+          406.9166
+        ],
+        [
+          886.8924,
+          405.8756
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          888.188,
+          406.916
+        ],
+        "restoredSharedCorner": [
+          887.881285,
+          405.641481
+        ],
+        "moves": [
+          {
+            "lot": 280,
+            "removedSourceVertices": [
+              {
+                "index": 4,
+                "point": [
+                  887.88,
+                  405.631
+                ]
+              },
+              {
+                "index": 5,
+                "point": [
+                  888.188,
+                  406.914
+                ]
+              },
+              {
+                "index": 6,
+                "point": [
+                  888.188,
+                  406.916
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              887.881285,
+              405.641481
+            ]
+          },
+          {
+            "lot": 281,
+            "removedSourceVertices": [
+              {
+                "index": 5,
+                "point": [
+                  888.188,
+                  406.916
+                ]
+              },
+              {
+                "index": 6,
+                "point": [
+                  888.188,
+                  406.914
+                ]
+              },
+              {
+                "index": 7,
+                "point": [
+                  887.879,
+                  405.631
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              887.881285,
+              405.641481
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 280,
+            "area": -0.040803624026011676
+          },
+          {
+            "lot": 281,
+            "area": -0.04324904904933646
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-499",
+      "sourceCurveIndex": 499,
+      "neighborLots": [
+        261,
+        262
+      ],
+      "points": [
+        [
+          947.1917,
+          378.5797
+        ],
+        [
+          948.0377,
+          379.5827
+        ],
+        [
+          949.6247,
+          378.2567
+        ],
+        [
+          948.7837,
+          377.2507
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          947.1917,
+          378.5797
+        ],
+        [
+          948.0377,
+          379.5827
+        ],
+        [
+          949.6247,
+          378.2567
+        ],
+        [
+          948.7837,
+          377.2507
+        ],
+        [
+          948.8187,
+          378.9307
+        ],
+        [
+          947.1917,
+          378.5797
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          948.83,
+          378.92
+        ],
+        "restoredSharedCorner": [
+          948.024012,
+          377.884886
+        ],
+        "moves": [
+          {
+            "lot": 261,
+            "removedSourceVertices": [
+              {
+                "index": 7,
+                "point": [
+                  948.003,
+                  377.857
+                ]
+              },
+              {
+                "index": 8,
+                "point": [
+                  948.038,
+                  377.903
+                ]
+              },
+              {
+                "index": 9,
+                "point": [
+                  948.818,
+                  378.905
+                ]
+              },
+              {
+                "index": 10,
+                "point": [
+                  948.83,
+                  378.92
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              948.024012,
+              377.884886
+            ]
+          },
+          {
+            "lot": 262,
+            "removedSourceVertices": [
+              {
+                "index": 4,
+                "point": [
+                  948.83,
+                  378.92
+                ]
+              },
+              {
+                "index": 5,
+                "point": [
+                  948.818,
+                  378.905
+                ]
+              },
+              {
+                "index": 6,
+                "point": [
+                  948.038,
+                  377.903
+                ]
+              },
+              {
+                "index": 7,
+                "point": [
+                  948.003,
+                  377.857
+                ]
+              },
+              {
+                "index": 8,
+                "point": [
+                  947.999,
+                  377.86
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              948.024012,
+              377.884886
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 261,
+            "area": -0.16283999706502073
+          },
+          {
+            "lot": 262,
+            "area": -0.1623479369445704
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-500",
+      "sourceCurveIndex": 500,
+      "neighborLots": [
+        255,
+        256
+      ],
+      "points": [
+        [
+          1013.4925,
+          349.8366
+        ],
+        [
+          1013.3645,
+          351.1426
+        ],
+        [
+          1015.4205,
+          351.3546
+        ],
+        [
+          1015.5555,
+          350.0496
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          1013.4925,
+          349.8366
+        ],
+        [
+          1013.3645,
+          351.1426
+        ],
+        [
+          1015.4205,
+          351.3546
+        ],
+        [
+          1015.5555,
+          350.0496
+        ],
+        [
+          1014.3765,
+          351.2466
+        ],
+        [
+          1013.4925,
+          349.8366
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          1014.371,
+          351.246
+        ],
+        "restoredSharedCorner": [
+          1014.450829,
+          349.935545
+        ],
+        "moves": [
+          {
+            "lot": 255,
+            "removedSourceVertices": [
+              {
+                "index": 17,
+                "point": [
+                  1014.457,
+                  349.899
+                ]
+              },
+              {
+                "index": 18,
+                "point": [
+                  1014.453,
+                  349.899
+                ]
+              },
+              {
+                "index": 19,
+                "point": [
+                  1014.371,
+                  351.238
+                ]
+              },
+              {
+                "index": 20,
+                "point": [
+                  1014.371,
+                  351.246
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              1014.450829,
+              349.935545
+            ]
+          },
+          {
+            "lot": 256,
+            "removedSourceVertices": [
+              {
+                "index": 26,
+                "point": [
+                  1014.371,
+                  351.246
+                ]
+              },
+              {
+                "index": 27,
+                "point": [
+                  1014.371,
+                  351.238
+                ]
+              },
+              {
+                "index": 0,
+                "point": [
+                  1014.453,
+                  349.899
+                ]
+              },
+              {
+                "index": 1,
+                "point": [
+                  1014.324,
+                  349.887
+                ]
+              },
+              {
+                "index": 2,
+                "point": [
+                  1014.192,
+                  349.875
+                ]
+              },
+              {
+                "index": 3,
+                "point": [
+                  1014.059,
+                  349.864
+                ]
+              },
+              {
+                "index": 4,
+                "point": [
+                  1013.926,
+                  349.853
+                ]
+              },
+              {
+                "index": 5,
+                "point": [
+                  1013.793,
+                  349.843
+                ]
+              },
+              {
+                "index": 6,
+                "point": [
+                  1013.66,
+                  349.834
+                ]
+              },
+              {
+                "index": 7,
+                "point": [
+                  1013.527,
+                  349.825
+                ]
+              },
+              {
+                "index": 8,
+                "point": [
+                  1013.394,
+                  349.817
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              1014.450829,
+              349.935545
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 255,
+            "area": -0.08478851895779371
+          },
+          {
+            "lot": 256,
+            "area": -0.02674781557288952
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-501",
+      "sourceCurveIndex": 501,
+      "neighborLots": [
+        87,
+        88
+      ],
+      "points": [
+        [
+          1089.5955,
+          361.8639
+        ],
+        [
+          1089.4985,
+          363.1729
+        ],
+        [
+          1091.5595,
+          363.3359
+        ],
+        [
+          1091.6625,
+          362.0279
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          1089.5955,
+          361.8639
+        ],
+        [
+          1089.4985,
+          363.1729
+        ],
+        [
+          1091.5595,
+          363.3359
+        ],
+        [
+          1091.6625,
+          362.0279
+        ],
+        [
+          1090.5125,
+          363.2529
+        ],
+        [
+          1089.5955,
+          361.8639
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          1090.616,
+          363.261
+        ],
+        "restoredSharedCorner": [
+          1090.616848,
+          361.944936
+        ],
+        "moves": [
+          {
+            "lot": 87,
+            "removedSourceVertices": [
+              {
+                "index": 9,
+                "point": [
+                  1090.616,
+                  363.261
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              1090.616848,
+              361.944936
+            ]
+          },
+          {
+            "lot": 88,
+            "removedSourceVertices": [
+              {
+                "index": 9,
+                "point": [
+                  1090.616,
+                  363.261
+                ]
+              },
+              {
+                "index": 10,
+                "point": [
+                  1090.617,
+                  363.142
+                ]
+              },
+              {
+                "index": 11,
+                "point": [
+                  1090.617,
+                  361.934
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              1090.616848,
+              361.944936
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 87,
+            "area": 1.4340318640170153
+          },
+          {
+            "lot": 88,
+            "area": -0.03734876002999954
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-502",
+      "sourceCurveIndex": 502,
+      "neighborLots": [
+        80,
+        81
+      ],
+      "points": [
+        [
+          1163.4031,
+          368.2409
+        ],
+        [
+          1163.0301,
+          369.4989
+        ],
+        [
+          1165.0091,
+          370.0959
+        ],
+        [
+          1165.3881,
+          368.8409
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          1163.4031,
+          368.2409
+        ],
+        [
+          1163.0301,
+          369.4989
+        ],
+        [
+          1165.0091,
+          370.0959
+        ],
+        [
+          1165.3881,
+          368.8409
+        ],
+        [
+          1164.0041,
+          369.7929
+        ],
+        [
+          1163.4031,
+          368.2409
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          1164.36,
+          369.9
+        ],
+        "restoredSharedCorner": [
+          1164.356009,
+          368.528933
+        ],
+        "moves": [
+          {
+            "lot": 80,
+            "removedSourceVertices": [
+              {
+                "index": 9,
+                "point": [
+                  1164.355,
+                  368.435
+                ]
+              },
+              {
+                "index": 10,
+                "point": [
+                  1164.359,
+                  369.549
+                ]
+              },
+              {
+                "index": 11,
+                "point": [
+                  1164.36,
+                  369.9
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              1164.356009,
+              368.528933
+            ]
+          },
+          {
+            "lot": 81,
+            "removedSourceVertices": [
+              {
+                "index": 24,
+                "point": [
+                  1164.36,
+                  369.9
+                ]
+              },
+              {
+                "index": 25,
+                "point": [
+                  1164.359,
+                  369.549
+                ]
+              },
+              {
+                "index": 26,
+                "point": [
+                  1164.355,
+                  368.435
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              1164.356009,
+              368.528933
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 80,
+            "area": -0.07081694056978449
+          },
+          {
+            "lot": 81,
+            "area": -0.10914564193808474
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-503",
+      "sourceCurveIndex": 503,
+      "neighborLots": [
+        74,
+        75
+      ],
+      "points": [
+        [
+          1188.948,
+          432.9919
+        ],
+        [
+          1187.636,
+          433.0059
+        ],
+        [
+          1187.649,
+          435.0739
+        ],
+        [
+          1188.961,
+          435.0649
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          1188.948,
+          432.9919
+        ],
+        [
+          1187.636,
+          433.0059
+        ],
+        [
+          1187.649,
+          435.0739
+        ],
+        [
+          1188.961,
+          435.0649
+        ],
+        [
+          1187.643,
+          434.0229
+        ],
+        [
+          1188.948,
+          432.9919
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          1187.642,
+          434.035
+        ],
+        "restoredSharedCorner": [
+          1188.95453,
+          434.033117
+        ],
+        "moves": [
+          {
+            "lot": 74,
+            "removedSourceVertices": [
+              {
+                "index": 5,
+                "point": [
+                  1188.952,
+                  434.033
+                ]
+              },
+              {
+                "index": 6,
+                "point": [
+                  1187.658,
+                  434.035
+                ]
+              },
+              {
+                "index": 7,
+                "point": [
+                  1187.642,
+                  434.035
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              1188.95453,
+              434.033117
+            ]
+          },
+          {
+            "lot": 75,
+            "removedSourceVertices": [
+              {
+                "index": 4,
+                "point": [
+                  1187.642,
+                  434.035
+                ]
+              },
+              {
+                "index": 5,
+                "point": [
+                  1188.888,
+                  432.993
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              1188.95453,
+              434.033117
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 74,
+            "area": 0.011436225497163832
+          },
+          {
+            "lot": 75,
+            "area": 0.69220568149467
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-505",
+      "sourceCurveIndex": 505,
+      "neighborLots": [
+        439,
+        440
+      ],
+      "points": [
+        [
+          627.8665,
+          325.3151
+        ],
+        [
+          628.2105,
+          326.5811
+        ],
+        [
+          630.2085,
+          326.0491
+        ],
+        [
+          629.8705,
+          324.7821
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          627.8665,
+          325.3151
+        ],
+        [
+          628.2105,
+          326.5811
+        ],
+        [
+          630.2085,
+          326.0491
+        ],
+        [
+          629.8705,
+          324.7821
+        ],
+        [
+          629.1935,
+          326.3191
+        ],
+        [
+          627.8665,
+          325.3151
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          629.187,
+          326.321
+        ],
+        "restoredSharedCorner": [
+          628.910669,
+          325.037384
+        ],
+        "moves": [
+          {
+            "lot": 439,
+            "removedSourceVertices": [
+              {
+                "index": 3,
+                "point": [
+                  629.187,
+                  326.321
+                ]
+              },
+              {
+                "index": 4,
+                "point": [
+                  627.868,
+                  325.321
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              628.910669,
+              325.037384
+            ]
+          },
+          {
+            "lot": 440,
+            "removedSourceVertices": [
+              {
+                "index": 7,
+                "point": [
+                  629.187,
+                  326.321
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              628.910669,
+              325.037384
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 439,
+            "area": 0.6681946329917992
+          },
+          {
+            "lot": 440,
+            "area": 2.34392949649191
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-506",
+      "sourceCurveIndex": 506,
+      "neighborLots": [
+        429,
+        430
+      ],
+      "points": [
+        [
+          641.7103,
+          365.6784
+        ],
+        [
+          641.3663,
+          364.4124
+        ],
+        [
+          639.3683,
+          364.9454
+        ],
+        [
+          639.7063,
+          366.2124
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          641.7103,
+          365.6784
+        ],
+        [
+          641.3663,
+          364.4124
+        ],
+        [
+          639.3683,
+          364.9454
+        ],
+        [
+          639.7063,
+          366.2124
+        ],
+        [
+          640.3833,
+          364.6744
+        ],
+        [
+          641.7103,
+          365.6784
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          640.399,
+          364.67
+        ],
+        "restoredSharedCorner": [
+          640.656208,
+          365.959281
+        ],
+        "moves": [
+          {
+            "lot": 429,
+            "removedSourceVertices": [
+              {
+                "index": 9,
+                "point": [
+                  640.399,
+                  364.67
+                ]
+              },
+              {
+                "index": 0,
+                "point": [
+                  641.705,
+                  365.657
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              640.656208,
+              365.959281
+            ]
+          },
+          {
+            "lot": 430,
+            "removedSourceVertices": [
+              {
+                "index": 2,
+                "point": [
+                  639.705,
+                  366.208
+                ]
+              },
+              {
+                "index": 3,
+                "point": [
+                  640.399,
+                  364.67
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              640.656208,
+              365.959281
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 429,
+            "area": 0.767993146990193
+          },
+          {
+            "lot": 430,
+            "area": 0.6994743694958743
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-507",
+      "sourceCurveIndex": 507,
+      "neighborLots": [
+        852,
+        853
+      ],
+      "points": [
+        [
+          525.9222,
+          357.946
+        ],
+        [
+          526.3682,
+          356.713
+        ],
+        [
+          524.4262,
+          356
+        ],
+        [
+          523.9752,
+          357.231
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          525.9222,
+          357.946
+        ],
+        [
+          526.3682,
+          356.713
+        ],
+        [
+          524.4262,
+          356
+        ],
+        [
+          523.9752,
+          357.231
+        ],
+        [
+          525.4122,
+          356.362
+        ],
+        [
+          525.9222,
+          357.946
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          525.347,
+          356.338
+        ],
+        "restoredSharedCorner": [
+          524.872071,
+          357.560359
+        ],
+        "moves": [
+          {
+            "lot": 852,
+            "removedSourceVertices": [
+              {
+                "index": 8,
+                "point": [
+                  525.347,
+                  356.338
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              524.872071,
+              357.560359
+            ]
+          },
+          {
+            "lot": 853,
+            "removedSourceVertices": [
+              {
+                "index": 1,
+                "point": [
+                  523.984,
+                  357.207
+                ]
+              },
+              {
+                "index": 2,
+                "point": [
+                  525.347,
+                  356.338
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              524.872071,
+              357.560359
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 852,
+            "area": 6.1044321744848276
+          },
+          {
+            "lot": 853,
+            "area": 0.6940910804987652
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-508",
+      "sourceCurveIndex": 508,
+      "neighborLots": [
+        687,
+        688
+      ],
+      "points": [
+        [
+          539.1917,
+          317.1598
+        ],
+        [
+          538.7167,
+          318.3828
+        ],
+        [
+          540.6397,
+          319.1398
+        ],
+        [
+          541.1217,
+          317.9208
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          539.1917,
+          317.1598
+        ],
+        [
+          538.7167,
+          318.3828
+        ],
+        [
+          540.6397,
+          319.1398
+        ],
+        [
+          541.1217,
+          317.9208
+        ],
+        [
+          539.6637,
+          318.7558
+        ],
+        [
+          539.1917,
+          317.1598
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          539.657,
+          318.753
+        ],
+        "restoredSharedCorner": [
+          540.120246,
+          317.525926
+        ],
+        "moves": [
+          {
+            "lot": 687,
+            "removedSourceVertices": [
+              {
+                "index": 2,
+                "point": [
+                  541.098,
+                  317.98
+                ]
+              },
+              {
+                "index": 3,
+                "point": [
+                  539.657,
+                  318.753
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              540.120246,
+              317.525926
+            ]
+          },
+          {
+            "lot": 688,
+            "removedSourceVertices": [
+              {
+                "index": 9,
+                "point": [
+                  539.657,
+                  318.753
+                ]
+              },
+              {
+                "index": 0,
+                "point": [
+                  539.162,
+                  317.235
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              540.120246,
+              317.525926
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 687,
+            "area": 0.9185485139896628
+          },
+          {
+            "lot": 688,
+            "area": 0.846735750004882
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-509",
+      "sourceCurveIndex": 509,
+      "neighborLots": [
+        694,
+        695
+      ],
+      "points": [
+        [
+          470.096,
+          300.6227
+        ],
+        [
+          469.942,
+          301.9247
+        ],
+        [
+          471.994,
+          302.1787
+        ],
+        [
+          472.155,
+          300.8767
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          470.096,
+          300.6227
+        ],
+        [
+          469.942,
+          301.9247
+        ],
+        [
+          471.994,
+          302.1787
+        ],
+        [
+          472.155,
+          300.8767
+        ],
+        [
+          470.952,
+          302.0497
+        ],
+        [
+          470.096,
+          300.6227
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          470.933,
+          302.047
+        ],
+        "restoredSharedCorner": [
+          471.098288,
+          300.746343
+        ],
+        "moves": [
+          {
+            "lot": 694,
+            "removedSourceVertices": [
+              {
+                "index": 4,
+                "point": [
+                  471.103,
+                  300.711
+                ]
+              },
+              {
+                "index": 5,
+                "point": [
+                  470.936,
+                  302.023
+                ]
+              },
+              {
+                "index": 6,
+                "point": [
+                  470.933,
+                  302.047
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              471.098288,
+              300.746343
+            ]
+          },
+          {
+            "lot": 695,
+            "removedSourceVertices": [
+              {
+                "index": 2,
+                "point": [
+                  470.933,
+                  302.047
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              471.098288,
+              300.746343
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 694,
+            "area": -0.17547202749119606
+          },
+          {
+            "lot": 695,
+            "area": 6.269737322974834
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-510",
+      "sourceCurveIndex": 510,
+      "neighborLots": [
+        844,
+        845
+      ],
+      "points": [
+        [
+          382.2088,
+          305.1872
+        ],
+        [
+          382.5528,
+          306.4542
+        ],
+        [
+          384.5508,
+          305.9212
+        ],
+        [
+          384.2128,
+          304.6542
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          382.2088,
+          305.1872
+        ],
+        [
+          382.5528,
+          306.4542
+        ],
+        [
+          384.5508,
+          305.9212
+        ],
+        [
+          384.2128,
+          304.6542
+        ],
+        [
+          383.5358,
+          306.1912
+        ],
+        [
+          382.2088,
+          305.1872
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          383.572,
+          306.182
+        ],
+        "restoredSharedCorner": [
+          383.322521,
+          304.890986
+        ],
+        "moves": [
+          {
+            "lot": 844,
+            "removedSourceVertices": [
+              {
+                "index": 6,
+                "point": [
+                  383.572,
+                  306.182
+                ]
+              },
+              {
+                "index": 7,
+                "point": [
+                  383.562,
+                  306.131
+                ]
+              },
+              {
+                "index": 0,
+                "point": [
+                  383.308,
+                  304.817
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              383.322521,
+              304.890986
+            ]
+          },
+          {
+            "lot": 845,
+            "removedSourceVertices": [
+              {
+                "index": 2,
+                "point": [
+                  383.308,
+                  304.817
+                ]
+              },
+              {
+                "index": 3,
+                "point": [
+                  383.562,
+                  306.131
+                ]
+              },
+              {
+                "index": 4,
+                "point": [
+                  383.572,
+                  306.182
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              383.322521,
+              304.890986
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 844,
+            "area": -0.39301939850702183
+          },
+          {
+            "lot": 845,
+            "area": -0.12198975000501378
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-511",
+      "sourceCurveIndex": 511,
+      "neighborLots": [
+        876,
+        877
+      ],
+      "points": [
+        [
+          290.4163,
+          380.8268
+        ],
+        [
+          290.0723,
+          379.5598
+        ],
+        [
+          288.0743,
+          380.0928
+        ],
+        [
+          288.4123,
+          381.3598
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          290.4163,
+          380.8268
+        ],
+        [
+          290.0723,
+          379.5598
+        ],
+        [
+          288.0743,
+          380.0928
+        ],
+        [
+          288.4123,
+          381.3598
+        ],
+        [
+          289.0893,
+          379.8228
+        ],
+        [
+          290.4163,
+          380.8268
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          289.124,
+          379.813
+        ],
+        "restoredSharedCorner": [
+          289.504406,
+          381.069335
+        ],
+        "moves": [
+          {
+            "lot": 876,
+            "removedSourceVertices": [
+              {
+                "index": 5,
+                "point": [
+                  289.124,
+                  379.813
+                ]
+              },
+              {
+                "index": 0,
+                "point": [
+                  290.406,
+                  380.788
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              289.504406,
+              381.069335
+            ]
+          },
+          {
+            "lot": 877,
+            "removedSourceVertices": [
+              {
+                "index": 2,
+                "point": [
+                  288.406,
+                  381.335
+                ]
+              },
+              {
+                "index": 3,
+                "point": [
+                  289.124,
+                  379.813
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              289.504406,
+              381.069335
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 876,
+            "area": 0.7785816910036374
+          },
+          {
+            "lot": 877,
+            "area": 0.8374983809917467
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-512",
+      "sourceCurveIndex": 512,
+      "neighborLots": [
+        833,
+        834
+      ],
+      "points": [
+        [
+          269.2083,
+          342.0055
+        ],
+        [
+          269.3933,
+          343.3045
+        ],
+        [
+          271.4413,
+          343.0235
+        ],
+        [
+          271.2633,
+          341.7235
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          269.2083,
+          342.0055
+        ],
+        [
+          269.3933,
+          343.3045
+        ],
+        [
+          271.4413,
+          343.0235
+        ],
+        [
+          271.2633,
+          341.7235
+        ],
+        [
+          270.4013,
+          343.1655
+        ],
+        [
+          269.2083,
+          342.0055
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          270.712,
+          343.124
+        ],
+        "restoredSharedCorner": [
+          270.431171,
+          341.83769
+        ],
+        "moves": [
+          {
+            "lot": 833,
+            "removedSourceVertices": [
+              {
+                "index": 7,
+                "point": [
+                  270.712,
+                  343.124
+                ]
+              },
+              {
+                "index": 0,
+                "point": [
+                  269.21,
+                  342.016
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              270.431171,
+              341.83769
+            ]
+          },
+          {
+            "lot": 834,
+            "removedSourceVertices": [
+              {
+                "index": 4,
+                "point": [
+                  270.43,
+                  341.832
+                ]
+              },
+              {
+                "index": 5,
+                "point": [
+                  270.636,
+                  342.773
+                ]
+              },
+              {
+                "index": 6,
+                "point": [
+                  270.712,
+                  343.124
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              270.431171,
+              341.83769
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 833,
+            "area": 0.7826486295016366
+          },
+          {
+            "lot": 834,
+            "area": -0.004956652992404997
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-513",
+      "sourceCurveIndex": 513,
+      "neighborLots": [
+        838,
+        839
+      ],
+      "points": [
+        [
+          322.5794,
+          324.7262
+        ],
+        [
+          323.1314,
+          325.9152
+        ],
+        [
+          325.0114,
+          325.0552
+        ],
+        [
+          324.4654,
+          323.8632
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          322.5794,
+          324.7262
+        ],
+        [
+          323.1314,
+          325.9152
+        ],
+        [
+          325.0114,
+          325.0552
+        ],
+        [
+          324.4654,
+          323.8632
+        ],
+        [
+          324.0564,
+          325.4922
+        ],
+        [
+          322.5794,
+          324.7262
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          324.061,
+          325.49
+        ],
+        "restoredSharedCorner": [
+          323.577582,
+          324.26945
+        ],
+        "moves": [
+          {
+            "lot": 838,
+            "removedSourceVertices": [
+              {
+                "index": 6,
+                "point": [
+                  324.061,
+                  325.49
+                ]
+              },
+              {
+                "index": 7,
+                "point": [
+                  324.059,
+                  325.484
+                ]
+              },
+              {
+                "index": 0,
+                "point": [
+                  323.572,
+                  324.255
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              323.577582,
+              324.26945
+            ]
+          },
+          {
+            "lot": 839,
+            "removedSourceVertices": [
+              {
+                "index": 5,
+                "point": [
+                  324.469,
+                  323.872
+                ]
+              },
+              {
+                "index": 6,
+                "point": [
+                  324.061,
+                  325.49
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              323.577582,
+              324.26945
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 838,
+            "area": -0.0723492319957586
+          },
+          {
+            "lot": 839,
+            "area": 0.5726448660061578
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-514",
+      "sourceCurveIndex": 514,
+      "neighborLots": [
+        860,
+        861
+      ],
+      "points": [
+        [
+          445.8753,
+          341.6549
+        ],
+        [
+          445.8703,
+          340.3429
+        ],
+        [
+          443.8023,
+          340.3419
+        ],
+        [
+          443.8013,
+          341.6529
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          445.8753,
+          341.6549
+        ],
+        [
+          445.8703,
+          340.3429
+        ],
+        [
+          443.8023,
+          340.3419
+        ],
+        [
+          443.8013,
+          341.6529
+        ],
+        [
+          444.8523,
+          340.3429
+        ],
+        [
+          445.8753,
+          341.6549
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          444.682,
+          340.342
+        ],
+        "restoredSharedCorner": [
+          444.654708,
+          341.653723
+        ],
+        "moves": [
+          {
+            "lot": 860,
+            "removedSourceVertices": [
+              {
+                "index": 9,
+                "point": [
+                  444.682,
+                  340.342
+                ]
+              },
+              {
+                "index": 10,
+                "point": [
+                  444.678,
+                  340.561
+                ]
+              },
+              {
+                "index": 11,
+                "point": [
+                  444.655,
+                  341.656
+                ]
+              },
+              {
+                "index": 0,
+                "point": [
+                  444.654,
+                  341.723
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              444.654708,
+              341.653723
+            ]
+          },
+          {
+            "lot": 861,
+            "removedSourceVertices": [
+              {
+                "index": 2,
+                "point": [
+                  444.654,
+                  341.723
+                ]
+              },
+              {
+                "index": 3,
+                "point": [
+                  444.655,
+                  341.656
+                ]
+              },
+              {
+                "index": 4,
+                "point": [
+                  444.678,
+                  340.561
+                ]
+              },
+              {
+                "index": 5,
+                "point": [
+                  444.682,
+                  340.342
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              444.654708,
+              341.653723
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 860,
+            "area": -0.2347546505043283
+          },
+          {
+            "lot": 861,
+            "area": -0.16336591499566566
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    },
+    {
+      "id": "service-symbol-515",
+      "sourceCurveIndex": 515,
+      "neighborLots": [
+        868,
+        869
+      ],
+      "points": [
+        [
+          368.3509,
+          352.6745
+        ],
+        [
+          367.9299,
+          351.4325
+        ],
+        [
+          365.9689,
+          352.0875
+        ],
+        [
+          366.3839,
+          353.3315
+        ]
+      ],
+      "sourceMarkPath": [
+        [
+          368.3509,
+          352.6745
+        ],
+        [
+          367.9299,
+          351.4325
+        ],
+        [
+          365.9689,
+          352.0875
+        ],
+        [
+          366.3839,
+          353.3315
+        ],
+        [
+          366.9639,
+          351.7545
+        ],
+        [
+          368.3509,
+          352.6745
+        ]
+      ],
+      "sourcePage": 3,
+      "kind": "unresolved-service-symbol",
+      "displayLabel": "رمز خدمة بالمخطط",
+      "geometryEffect": "annotation-only-no-area-deduction",
+      "functionVerified": false,
+      "dimensionsVerified": false,
+      "sourceSymbolIsMetric": false,
+      "correction": {
+        "oldSharedCorner": [
+          367.04,
+          351.73
+        ],
+        "restoredSharedCorner": [
+          367.439269,
+          352.978995
+        ],
+        "moves": [
+          {
+            "lot": 868,
+            "removedSourceVertices": [
+              {
+                "index": 5,
+                "point": [
+                  367.04,
+                  351.73
+                ]
+              },
+              {
+                "index": 6,
+                "point": [
+                  367.07,
+                  351.825
+                ]
+              },
+              {
+                "index": 7,
+                "point": [
+                  367.431,
+                  352.954
+                ]
+              },
+              {
+                "index": 8,
+                "point": [
+                  367.446,
+                  353
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              367.439269,
+              352.978995
+            ]
+          },
+          {
+            "lot": 869,
+            "removedSourceVertices": [
+              {
+                "index": 6,
+                "point": [
+                  367.446,
+                  353
+                ]
+              },
+              {
+                "index": 7,
+                "point": [
+                  367.431,
+                  352.954
+                ]
+              },
+              {
+                "index": 8,
+                "point": [
+                  367.07,
+                  351.825
+                ]
+              },
+              {
+                "index": 9,
+                "point": [
+                  367.04,
+                  351.73
+                ]
+              }
+            ],
+            "newRoadCorner": [
+              367.439269,
+              352.978995
+            ]
+          }
+        ],
+        "drawingAreaIncreaseMapUnits": [
+          {
+            "lot": 868,
+            "area": -0.052243083009670954
+          },
+          {
+            "lot": 869,
+            "area": -0.07456570100475801
+          }
+        ]
+      },
+      "notice": "الشكل المستطيل من رمز البروشور، وليس حدود غرفة كهرباء مساحية معتمدة. حُفظت المساحة الصافية من الجدول دون خصم مساحة الرمز."
+    }
+  ],
+  "ignoredOutsidePalaces": [
+    {
+      "sourceCurveIndex": 492,
+      "reason": "Outside the 140 palace plots",
+      "nearestLots": [
+        444,
+        443
+      ]
+    }
+  ],
+  "verifiedElectricalRooms": 0,
+  "exclusionPolygons": [],
+  "notice": "These are precise copies of brochure symbols, not surveyed electrical-room exclusions."
+}

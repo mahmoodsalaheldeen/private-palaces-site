@@ -1,0 +1,2314 @@
+{
+  "styles": [
+    {
+      "id": "classic",
+      "name": "الكلاسيك",
+      "image": "assets/journey/style-classic.jpg",
+      "description": "تناظر وزخرفة وأعمدة وأقواس بارزة.",
+      "sourcePage": 9
+    },
+    {
+      "id": "neoclassic",
+      "name": "النيوكلاسيك",
+      "image": "assets/journey/style-neoclassic.jpg",
+      "description": "نسب كلاسيكية وتفاصيل أكثر هدوءًا.",
+      "sourcePage": 9
+    },
+    {
+      "id": "modern",
+      "name": "المودرن",
+      "image": "assets/journey/style-modern.jpg",
+      "description": "كتل صريحة، وخطوط أقل، وحضور للمادة.",
+      "sourcePage": 9
+    }
+  ],
+  "models": [
+    {
+      "id": "A",
+      "name": "نموذج A",
+      "shape": "تكوين على حرف H",
+      "area": 1090,
+      "areaType": "total-built-area",
+      "areaLabel": "إجمالي مسطحات البناء لجميع الأدوار",
+      "areaSource": "002- MARINA-PALACES _OP(A-B).pdf، الخيار A، صفحات 3–5، إصدار 17 نوفمبر 2026",
+      "floors": [
+        {
+          "id": "ground",
+          "name": "الدور الأرضي",
+          "image": "assets/plans-ab-verified/a-ground.webp",
+          "details": [
+            "مسطح بناء الدور: 445 م²",
+            "مجلس رجال ومجلس نساء",
+            "معيشة عائلية وقاعتا طعام",
+            "مطبخ ومطبخ خدمة ومخزن",
+            "مغاسل ودورات مياه",
+            "بهو وممرات",
+            "مصعد وسلالم"
+          ],
+          "sourcePage": 3,
+          "sourcePdf": "002- MARINA-PALACES _OP(A-B).pdf",
+          "area": 445,
+          "areaType": "floor-built-area"
+        },
+        {
+          "id": "first",
+          "name": "الدور الأول",
+          "image": "assets/plans-ab-verified/a-first.webp",
+          "details": [
+            "مسطح بناء الدور: 445 م²",
+            "ست غرف نوم مسماة Master Bedroom",
+            "غرف ملابس وحمامات",
+            "معيشة ومطبخ خدمة",
+            "غسيل وكي",
+            "مكتب ضمن أحد الأجنحة",
+            "شرفات وفراغات مفتوحة على الأسفل",
+            "مصعد وسلالم"
+          ],
+          "sourcePage": 4,
+          "sourcePdf": "002- MARINA-PALACES _OP(A-B).pdf",
+          "area": 445,
+          "areaType": "floor-built-area"
+        },
+        {
+          "id": "roof",
+          "name": "الملحق والسطح",
+          "image": "assets/plans-ab-verified/a-roof.webp",
+          "details": [
+            "مسطح بناء الدور: 200 م²",
+            "معيشة وسينما",
+            "صالة رياضية وسبا",
+            "غرفة عاملة",
+            "ركن تحضير مفتوح",
+            "مخازن ودورات مياه",
+            "تراسات سطح",
+            "مصعد وسلالم"
+          ],
+          "sourcePage": 5,
+          "sourcePdf": "002- MARINA-PALACES _OP(A-B).pdf",
+          "area": 200,
+          "areaType": "floor-built-area"
+        }
+      ],
+      "badge": "A",
+      "planTone": "light",
+      "sourcePdf": "002- MARINA-PALACES _OP(A-B).pdf",
+      "sourceOption": "A",
+      "referenceLandArea": 1750,
+      "areaNote": "مجموع مسطحات الأدوار: 445 + 445 + 200 = 1090 م²",
+      "family": "old"
+    },
+    {
+      "id": "B",
+      "name": "نموذج B",
+      "shape": "تكوين مربع بفناء داخلي",
+      "area": 1165,
+      "areaType": "total-built-area",
+      "areaLabel": "إجمالي مسطحات البناء لجميع الأدوار",
+      "areaSource": "002- MARINA-PALACES _OP(A-B).pdf، الخيار B، صفحات 7–9، إصدار 17 نوفمبر 2026",
+      "floors": [
+        {
+          "id": "ground",
+          "name": "الدور الأرضي",
+          "image": "assets/plans-ab-verified/b-ground.webp",
+          "details": [
+            "مسطح بناء الدور: 475 م²",
+            "فناء داخلي مفتوح",
+            "مجلس رجال ومجلس نساء",
+            "معيشة عائلية وقاعتا طعام",
+            "مطبخ ومطبخ خدمة ومخزن",
+            "مغاسل ودورات مياه",
+            "بهو وممرات حول الفناء",
+            "مصعد وسلالم"
+          ],
+          "sourcePage": 7,
+          "sourcePdf": "002- MARINA-PALACES _OP(A-B).pdf",
+          "area": 475,
+          "areaType": "floor-built-area"
+        },
+        {
+          "id": "first",
+          "name": "الدور الأول",
+          "image": "assets/plans-ab-verified/b-first.webp",
+          "details": [
+            "مسطح بناء الدور: 475 م²",
+            "خمس غرف نوم مسماة Master Bedroom",
+            "غرف ملابس وحمامات",
+            "معيشة ومطبخ خدمة",
+            "غسيل وكي",
+            "ممرات حول الفناء",
+            "فراغات مفتوحة على الأسفل",
+            "مصعد وسلالم"
+          ],
+          "sourcePage": 8,
+          "sourcePdf": "002- MARINA-PALACES _OP(A-B).pdf",
+          "area": 475,
+          "areaType": "floor-built-area"
+        },
+        {
+          "id": "roof",
+          "name": "الملحق والسطح",
+          "image": "assets/plans-ab-verified/b-roof.webp",
+          "details": [
+            "مسطح بناء الدور: 215 م²",
+            "معيشة وسينما",
+            "صالة رياضية مسماة GYM",
+            "غرفة عاملة",
+            "دورات مياه",
+            "تراسات سطح",
+            "فراغ الفناء المفتوح",
+            "مصعد وسلالم"
+          ],
+          "sourcePage": 9,
+          "sourcePdf": "002- MARINA-PALACES _OP(A-B).pdf",
+          "area": 215,
+          "areaType": "floor-built-area"
+        }
+      ],
+      "badge": "B",
+      "planTone": "light",
+      "sourcePdf": "002- MARINA-PALACES _OP(A-B).pdf",
+      "sourceOption": "B",
+      "referenceLandArea": 1750,
+      "areaNote": "مجموع مسطحات الأدوار: 475 + 475 + 215 = 1165 م²",
+      "family": "old"
+    },
+    {
+      "id": "C",
+      "name": "نموذج C",
+      "shape": "ضيافة ومعيشة عائلية وستة أجنحة نوم",
+      "area": 1000,
+      "areaType": "total-built-area",
+      "areaLabel": "إجمالي مسطحات البناء لجميع الأدوار",
+      "areaSource": "001- MARINA-PALACES _CDP_Compiled Drawings Package.pdf، الخيار A، صفحات 3–6",
+      "sourcePdf": "001- MARINA-PALACES _CDP_Compiled Drawings Package.pdf",
+      "sourceOption": "A",
+      "referenceLandArea": 1750,
+      "floors": [
+        {
+          "id": "ground",
+          "name": "الدور الأرضي",
+          "image": "assets/plans-c-monochrome-v14/c-ground.png",
+          "sourcePage": 4,
+          "area": 432,
+          "areaType": "floor-built-area",
+          "details": [
+            "مسطح بناء الدور: 432 م²",
+            "مجلس رجال ومجلس نساء",
+            "منطقة عائلية ومنطقتا طعام",
+            "مطبخ وركن قهوة",
+            "غرفة عاملة ومخزن وغسيل",
+            "مغاسل ودورات مياه",
+            "مصعد وسلالم"
+          ],
+          "imageSource": "صورة النموذج C المقدمة من المستخدم، 1.png"
+        },
+        {
+          "id": "first",
+          "name": "الدور الأول",
+          "image": "assets/plans-c-monochrome-v14/c-first.png",
+          "sourcePage": 5,
+          "area": 438,
+          "areaType": "floor-built-area",
+          "details": [
+            "مسطح بناء الدور: 438 م²",
+            "ست غرف نوم مسماة Master Bedroom",
+            "غرف ملابس وحمامات",
+            "معيشة ومطبخ خدمة",
+            "مكتب ضمن أحد الأجنحة",
+            "فراغات مفتوحة على الأسفل",
+            "مصعد وسلالم"
+          ],
+          "imageSource": "صورة النموذج C المقدمة من المستخدم، 2.png"
+        },
+        {
+          "id": "roof",
+          "name": "الملحق",
+          "image": "assets/plans-c-monochrome-v14/c-roof.png",
+          "sourcePage": 6,
+          "area": 130,
+          "areaType": "floor-built-area",
+          "details": [
+            "مسطح بناء الدور: 130 م²",
+            "صالة رياضية",
+            "سينما وغرفة ألعاب",
+            "سبا",
+            "مصعد وسلالم"
+          ],
+          "imageSource": "صورة النموذج C المقدمة من المستخدم، 3.png"
+        },
+        {
+          "id": "site",
+          "name": "مخطط الموقع",
+          "image": "assets/plan-A-site.webp",
+          "sourcePage": 3,
+          "details": [
+            "مساحة أرض المثال المرجعي: 1,750 م²",
+            "الأبعاد المرجعية: 35 × 50 م",
+            "مسبحان ومناطق جلوس خارجية",
+            "مواقف ومساحات أنشطة خارجية",
+            "الموقع المعروض مثال مرجعي؛ تراجع ملاءمته للأرض المختارة مع فريق إحياء"
+          ]
+        }
+      ],
+      "badge": "C",
+      "planTone": "light",
+      "monochromePlans": true,
+      "family": "old"
+    },
+    {
+      "id": "M700",
+      "name": "نموذج 700",
+      "shape": "خمس غرف نوم ماستر ومعيشة عائلية",
+      "area": 700,
+      "areaType": "total-built-area",
+      "areaLabel": "إجمالي مسطحات البناء لجميع الأدوار",
+      "areaSource": "001- MARINA-PALACES _CDP_Compiled Drawings Package.pdf، الخيار B، صفحات 8–11",
+      "sourcePdf": "001- MARINA-PALACES _CDP_Compiled Drawings Package.pdf",
+      "sourceOption": "B",
+      "referenceLandArea": 1750,
+      "floors": [
+        {
+          "id": "ground",
+          "name": "الدور الأرضي",
+          "image": "assets/plan-B-ground.webp",
+          "sourcePage": 9,
+          "area": 310,
+          "areaType": "floor-built-area",
+          "details": [
+            "مسطح بناء الدور: 310 م²",
+            "مجلس رجال ومجلس نساء",
+            "معيشة عائلية ومنطقتا طعام",
+            "مطبخ",
+            "غرفة عاملة ومخزن وغسيل",
+            "مغاسل ودورات مياه",
+            "مصعد وسلالم"
+          ]
+        },
+        {
+          "id": "first",
+          "name": "الدور الأول",
+          "image": "assets/plan-B-first.webp",
+          "sourcePage": 10,
+          "area": 282,
+          "areaType": "floor-built-area",
+          "details": [
+            "مسطح بناء الدور: 282 م²",
+            "خمس غرف نوم مسماة Master Bedroom",
+            "غرف ملابس وحمامات",
+            "معيشة ومطبخ خدمة",
+            "شرفة وفراغات مفتوحة على الأسفل",
+            "مصعد وسلالم"
+          ]
+        },
+        {
+          "id": "roof",
+          "name": "الملحق",
+          "image": "assets/plan-B-second.webp",
+          "sourcePage": 11,
+          "area": 108,
+          "areaType": "floor-built-area",
+          "details": [
+            "مسطح بناء الدور: 108 م²",
+            "سينما وغرفة ألعاب",
+            "صالة رياضية وسبا",
+            "منطقة خارجية",
+            "مصعد ودرج"
+          ]
+        },
+        {
+          "id": "site",
+          "name": "مخطط الموقع",
+          "image": "assets/plan-B-site.webp",
+          "sourcePage": 8,
+          "details": [
+            "مساحة أرض المثال المرجعي: 1,750 م²",
+            "الأبعاد المرجعية: 35 × 50 م",
+            "مسبح وتراس",
+            "مواقف ومساحات أنشطة خارجية",
+            "الموقع المعروض مثال مرجعي؛ تراجع ملاءمته للأرض المختارة مع فريق إحياء"
+          ]
+        }
+      ],
+      "badge": "700",
+      "planTone": "light",
+      "family": "old"
+    },
+    {
+      "id": "M500A",
+      "name": "فئة 500 · البديل الأول",
+      "shape": "أربع غرف نوم وتوزيع عرضي",
+      "area": 496,
+      "areaType": "total-built-area",
+      "areaLabel": "إجمالي مسطحات البناء لجميع الأدوار",
+      "areaSource": "001- MARINA-PALACES _CDP_Compiled Drawings Package.pdf، الخيار C، صفحات 13–16",
+      "sourcePdf": "001- MARINA-PALACES _CDP_Compiled Drawings Package.pdf",
+      "sourceOption": "C",
+      "referenceLandArea": 875,
+      "floors": [
+        {
+          "id": "ground",
+          "name": "الدور الأرضي",
+          "image": "assets/plan-C-ground.webp",
+          "sourcePage": 14,
+          "area": 204,
+          "areaType": "floor-built-area",
+          "details": [
+            "مسطح بناء الدور: 204 م²",
+            "مجلس ومعيشة عائلية",
+            "منطقتا طعام ومطبخ",
+            "غرفة عاملة ومخزن وغسيل",
+            "دورات مياه",
+            "مداخل ضيوف وعائلة وخدمة مستقلة",
+            "نواة حركة رأسية وفراغ داخلي مفتوح على الأسفل في الدور الأعلى"
+          ]
+        },
+        {
+          "id": "first",
+          "name": "الدور الأول",
+          "image": "assets/plan-C-first.webp",
+          "sourcePage": 15,
+          "area": 212,
+          "areaType": "floor-built-area",
+          "details": [
+            "مسطح بناء الدور: 212 م²",
+            "أربع غرف نوم بحسب الأثاث المرسوم",
+            "معيشة وطعام ومطبخ خدمة",
+            "حمامات ومساحات ملابس",
+            "درج وفراغ مفتوح على الأسفل"
+          ]
+        },
+        {
+          "id": "roof",
+          "name": "الملحق",
+          "image": "assets/plan-C-second.webp",
+          "sourcePage": 16,
+          "area": 80,
+          "areaType": "floor-built-area",
+          "details": [
+            "مسطح بناء الدور: 80 م²",
+            "منطقة جلوس وسطية",
+            "غرفة بتجهيزات رياضية ظاهرة في الرسم",
+            "غرفة عرض وجلوس محيطي بحسب الأثاث",
+            "درج وتراسات سطح"
+          ]
+        },
+        {
+          "id": "site",
+          "name": "مخطط الموقع",
+          "image": "assets/plan-C-site.webp",
+          "sourcePage": 13,
+          "details": [
+            "مساحة أرض المثال المرجعي: 875 م²",
+            "الأبعاد المرجعية: 35 × 25 م",
+            "مداخل ضيوف وعائلة منفصلة",
+            "مسبح وجلسات ومواقف ومساحات أنشطة خارجية",
+            "الموقع المعروض مثال مرجعي؛ تراجع ملاءمته للأرض المختارة مع فريق إحياء"
+          ]
+        }
+      ],
+      "areaNote": "مسمى الملف فئة 500؛ المساحة الدقيقة من مجموع الأدوار 204 + 212 + 80 = 496 م²",
+      "badge": "500·1",
+      "planTone": "light",
+      "family": "old"
+    },
+    {
+      "id": "M500B",
+      "name": "فئة 500 · البديل الثاني",
+      "shape": "أربع غرف نوم وتوزيع حول نواة الحركة",
+      "area": 491,
+      "areaType": "total-built-area",
+      "areaLabel": "إجمالي مسطحات البناء لجميع الأدوار",
+      "areaSource": "001- MARINA-PALACES _CDP_Compiled Drawings Package.pdf، الخيار D، صفحات 18–21",
+      "sourcePdf": "001- MARINA-PALACES _CDP_Compiled Drawings Package.pdf",
+      "sourceOption": "D",
+      "referenceLandArea": 875,
+      "floors": [
+        {
+          "id": "ground",
+          "name": "الدور الأرضي",
+          "image": "assets/plan-D-ground.webp",
+          "sourcePage": 19,
+          "area": 194,
+          "areaType": "floor-built-area",
+          "details": [
+            "مسطح بناء الدور: 194 م²",
+            "مجلس ومعيشة عائلية",
+            "منطقتا طعام ومطبخ",
+            "غرفة عاملة ومخزن وغسيل",
+            "مغاسل ودورات مياه",
+            "مداخل ضيوف وعائلة وخدمة",
+            "بهو ونواة حركة رأسية"
+          ]
+        },
+        {
+          "id": "first",
+          "name": "الدور الأول",
+          "image": "assets/plan-D-first.webp",
+          "sourcePage": 20,
+          "area": 205,
+          "areaType": "floor-built-area",
+          "details": [
+            "مسطح بناء الدور: 205 م²",
+            "أربع غرف نوم بحسب الأثاث المرسوم",
+            "مناطق معيشة وخدمات مساندة",
+            "حمامات ومساحات ملابس",
+            "درج وفراغات مفتوحة على الأسفل"
+          ]
+        },
+        {
+          "id": "roof",
+          "name": "الملحق",
+          "image": "assets/plan-D-second.webp",
+          "sourcePage": 21,
+          "area": 92,
+          "areaType": "floor-built-area",
+          "details": [
+            "مسطح بناء الدور: 92 م²",
+            "غرفة عرض وجلوس محيطي بحسب الأثاث",
+            "معيشة وسطية",
+            "غرفة بتجهيزات رياضية ظاهرة في الرسم",
+            "دورة مياه",
+            "درج وتراسات سطح"
+          ]
+        },
+        {
+          "id": "site",
+          "name": "مخطط الموقع",
+          "image": "assets/plan-D-site.webp",
+          "sourcePage": 18,
+          "details": [
+            "مساحة أرض المثال المرجعي: 875 م²",
+            "الأبعاد المرجعية: 35 × 25 م",
+            "مداخل ضيوف وعائلة منفصلة",
+            "مسبح وجلسات ومواقف خارجية",
+            "الموقع المعروض مثال مرجعي؛ تراجع ملاءمته للأرض المختارة مع فريق إحياء"
+          ]
+        }
+      ],
+      "areaNote": "مسمى الملف فئة 500؛ المساحة الدقيقة من مجموع الأدوار 194 + 205 + 92 = 491 م²",
+      "badge": "500·2",
+      "planTone": "light",
+      "family": "old"
+    },
+    {
+      "id": "NA",
+      "code": "A",
+      "badge": "A",
+      "name": "النموذج الجديد A",
+      "shape": "قصر حرف H",
+      "family": "new",
+      "newModel": true,
+      "area": null,
+      "builtArea": null,
+      "areaType": "not-provided",
+      "areaLabel": "إجمالي مسطحات البناء غير مزود",
+      "areaNote": "مخططات مرجعية للشكل على أرض 35 × 28.55م. مستهدف البناء لأقسام A في البلوك الأول 800م² لجميع الأدوار؛ تطابق المخططات مع المستهدف يحتاج مراجعة.",
+      "referenceLandArea": 999.25,
+      "landDimensions": [
+        35,
+        28.55
+      ],
+      "planTone": "light",
+      "monochromePlans": true,
+      "footprintMeasurement": {
+        "dimensionsM": [
+          31,
+          20.55
+        ],
+        "approximate": true,
+        "kind": "main-building-envelope-read-from-reference-png",
+        "notSurveyData": true,
+        "includesPorchesAndExternalCanopies": false,
+        "requiresEngineeringVerification": true
+      },
+      "floors": [
+        {
+          "id": "ground",
+          "name": "الدور الأرضي",
+          "image": "assets/plans-new-v15/na-ground.png",
+          "registeredImage": "assets/plans-new-v15/na-ground-registered.svg",
+          "sourceImageName": "codex-clipboard-e38fa6d9-caa4-4588-9e92-d6c8bd2c8a71.png",
+          "imageSource": "صور النماذج الجديدة المقدمة من المستخدم، نوفمبر 2026",
+          "registration": {
+            "kind": "uniform-parcel-border-registration",
+            "displayOnly": true,
+            "sourceImageSize": [
+              904,
+              759
+            ],
+            "sourceParcelBoundsPx": [
+              66,
+              69,
+              883,
+              735
+            ],
+            "sourceParcelCornersPx": [
+              [
+                66,
+                69
+              ],
+              [
+                883,
+                69
+              ],
+              [
+                883,
+                735
+              ],
+              [
+                66,
+                735
+              ]
+            ],
+            "referenceLandDimensionsM": [
+              35,
+              28.55
+            ],
+            "uniformMetresPerPixel": 0.042839657282741736,
+            "matrix": [
+              0.042839657282741736,
+              0,
+              0,
+              0.042839657282741736,
+              -2.8274173806609544,
+              -2.95593635250918
+            ],
+            "viewBox": [
+              -4,
+              -3.7,
+              41,
+              34.3
+            ],
+            "outputSize": [
+              1640,
+              1372
+            ],
+            "observedDepthM": 28.531211750305996,
+            "depthResidualM": -0.018788249694004833,
+            "method": "Parcel width and northwest border aligned; original pixels unchanged; no independent x/y scaling",
+            "sourceSha256": "e5d141a253e4745984605ab5c04dc464aeb19df6b4987b13cb70e1f44cead696"
+          },
+          "details": [
+            "مجلس رجال ومجلس نساء",
+            "معيشة عائلية ومنطقتا طعام",
+            "مطبخ ومطبخ خدمة وخدمات مساندة",
+            "مصعد وسلالم"
+          ]
+        },
+        {
+          "id": "first",
+          "name": "الدور الأول",
+          "image": "assets/plans-new-v15/na-first.png",
+          "registeredImage": "assets/plans-new-v15/na-first-registered.svg",
+          "sourceImageName": "codex-clipboard-468118c4-6bbd-4153-807c-ba53fccb9235.png",
+          "imageSource": "صور النماذج الجديدة المقدمة من المستخدم، نوفمبر 2026",
+          "registration": {
+            "kind": "uniform-parcel-border-registration",
+            "displayOnly": true,
+            "sourceImageSize": [
+              902,
+              754
+            ],
+            "sourceParcelBoundsPx": [
+              62,
+              66,
+              879,
+              732
+            ],
+            "sourceParcelCornersPx": [
+              [
+                62,
+                66
+              ],
+              [
+                879,
+                66
+              ],
+              [
+                879,
+                732
+              ],
+              [
+                62,
+                732
+              ]
+            ],
+            "referenceLandDimensionsM": [
+              35,
+              28.55
+            ],
+            "uniformMetresPerPixel": 0.042839657282741736,
+            "matrix": [
+              0.042839657282741736,
+              0,
+              0,
+              0.042839657282741736,
+              -2.656058751529988,
+              -2.8274173806609544
+            ],
+            "viewBox": [
+              -4,
+              -3.7,
+              41,
+              34.3
+            ],
+            "outputSize": [
+              1640,
+              1372
+            ],
+            "observedDepthM": 28.531211750305996,
+            "depthResidualM": -0.018788249694004833,
+            "method": "Parcel width and northwest border aligned; original pixels unchanged; no independent x/y scaling",
+            "sourceSha256": "e804e02db1d5535347bd3e899c1477ac2d61dd12fa0d309cb670529c25c198a8"
+          },
+          "details": [
+            "أجنحة نوم وغرف ملابس ودورات مياه",
+            "معيشة عائلية ومكتب",
+            "فراغات مفتوحة على الأسفل",
+            "مصعد وسلالم"
+          ]
+        },
+        {
+          "id": "roof",
+          "name": "الدور الملحق",
+          "image": "assets/plans-new-v15/na-roof.png",
+          "registeredImage": "assets/plans-new-v15/na-roof-registered.svg",
+          "sourceImageName": "codex-clipboard-e90abc66-40c1-481e-880e-ab6234b9e443.png",
+          "imageSource": "صور النماذج الجديدة المقدمة من المستخدم، نوفمبر 2026",
+          "registration": {
+            "kind": "uniform-parcel-border-registration",
+            "displayOnly": true,
+            "sourceImageSize": [
+              918,
+              766
+            ],
+            "sourceParcelBoundsPx": [
+              75,
+              66,
+              892,
+              732
+            ],
+            "sourceParcelCornersPx": [
+              [
+                75,
+                66
+              ],
+              [
+                892,
+                66
+              ],
+              [
+                892,
+                732
+              ],
+              [
+                75,
+                732
+              ]
+            ],
+            "referenceLandDimensionsM": [
+              35,
+              28.55
+            ],
+            "uniformMetresPerPixel": 0.042839657282741736,
+            "matrix": [
+              0.042839657282741736,
+              0,
+              0,
+              0.042839657282741736,
+              -3.2129742962056302,
+              -2.8274173806609544
+            ],
+            "viewBox": [
+              -4,
+              -3.7,
+              41,
+              34.3
+            ],
+            "outputSize": [
+              1640,
+              1372
+            ],
+            "observedDepthM": 28.531211750305996,
+            "depthResidualM": -0.018788249694004833,
+            "method": "Parcel width and northwest border aligned; original pixels unchanged; no independent x/y scaling",
+            "sourceSha256": "fd5d82b0caa91fb7f15dc2da4ee3aa42ed1551861a02804af93da888fa96b0d6"
+          },
+          "details": [
+            "صالة رياضية وسبا",
+            "سينما وغرفة ألعاب ومعيشة",
+            "غرفة عاملة وخدمات",
+            "تراسات سطح ومصعد وسلالم"
+          ]
+        },
+        {
+          "id": "site",
+          "name": "الموقع العام",
+          "image": "assets/plans-new-v15/na-site.png",
+          "registeredImage": "assets/plans-new-v15/na-site-registered.svg",
+          "sourceImageName": "codex-clipboard-d82c91ac-c41d-4433-9314-ee8607af369f.png",
+          "imageSource": "صور النماذج الجديدة المقدمة من المستخدم، نوفمبر 2026",
+          "registration": {
+            "kind": "uniform-parcel-border-registration",
+            "displayOnly": true,
+            "sourceImageSize": [
+              913,
+              759
+            ],
+            "sourceParcelBoundsPx": [
+              69,
+              69,
+              886,
+              736
+            ],
+            "sourceParcelCornersPx": [
+              [
+                69,
+                69
+              ],
+              [
+                886,
+                69
+              ],
+              [
+                886,
+                736
+              ],
+              [
+                69,
+                736
+              ]
+            ],
+            "referenceLandDimensionsM": [
+              35,
+              28.55
+            ],
+            "uniformMetresPerPixel": 0.042839657282741736,
+            "matrix": [
+              0.042839657282741736,
+              0,
+              0,
+              0.042839657282741736,
+              -2.95593635250918,
+              -2.95593635250918
+            ],
+            "viewBox": [
+              -4,
+              -3.7,
+              41,
+              34.3
+            ],
+            "outputSize": [
+              1640,
+              1372
+            ],
+            "observedDepthM": 28.574051407588737,
+            "depthResidualM": 0.02405140758873614,
+            "method": "Parcel width and northwest border aligned; original pixels unchanged; no independent x/y scaling",
+            "sourceSha256": "b189ef5d520a1775e71b302aa774be0837b768dbd9b116838a08bf6de9083e09"
+          },
+          "details": [
+            "أرض المثال: 35 × 28.55 م",
+            "تكوين H ضمن الموقع العام",
+            "مواقف ومساحات خارجية ومسبح",
+            "حدود المثال مرجعية وتراجع مع الأرض المختارة"
+          ]
+        }
+      ],
+      "referenceOnly": true,
+      "originalPlansUnchanged": true
+    },
+    {
+      "id": "NB",
+      "code": "B",
+      "badge": "B",
+      "name": "النموذج الجديد B",
+      "shape": "قصر بفناء داخلي",
+      "family": "new",
+      "newModel": true,
+      "area": null,
+      "builtArea": null,
+      "areaType": "not-provided",
+      "areaLabel": "إجمالي مسطحات البناء غير مزود",
+      "areaNote": "مخططات مرجعية للشكل على أرض 35 × 28.55م. مستهدف البناء لأقسام A في البلوك الأول 800م² لجميع الأدوار؛ تطابق المخططات مع المستهدف يحتاج مراجعة.",
+      "referenceLandArea": 999.25,
+      "landDimensions": [
+        35,
+        28.55
+      ],
+      "planTone": "light",
+      "monochromePlans": true,
+      "footprintMeasurement": {
+        "dimensionsM": [
+          31,
+          20.55
+        ],
+        "approximate": true,
+        "kind": "main-building-envelope-read-from-reference-png",
+        "notSurveyData": true,
+        "includesPorchesAndExternalCanopies": false,
+        "requiresEngineeringVerification": true
+      },
+      "floors": [
+        {
+          "id": "ground",
+          "name": "الدور الأرضي",
+          "image": "assets/plans-new-v15/nb-ground.png",
+          "registeredImage": "assets/plans-new-v15/nb-ground-registered.svg",
+          "sourceImageName": "codex-clipboard-afb2239b-5107-4f76-90d6-04a1241bf0a6.png",
+          "imageSource": "صور النماذج الجديدة المقدمة من المستخدم، نوفمبر 2026",
+          "registration": {
+            "kind": "uniform-parcel-border-registration",
+            "displayOnly": true,
+            "sourceImageSize": [
+              912,
+              761
+            ],
+            "sourceParcelBoundsPx": [
+              68,
+              69,
+              885,
+              735
+            ],
+            "sourceParcelCornersPx": [
+              [
+                68,
+                69
+              ],
+              [
+                885,
+                69
+              ],
+              [
+                885,
+                735
+              ],
+              [
+                68,
+                735
+              ]
+            ],
+            "referenceLandDimensionsM": [
+              35,
+              28.55
+            ],
+            "uniformMetresPerPixel": 0.042839657282741736,
+            "matrix": [
+              0.042839657282741736,
+              0,
+              0,
+              0.042839657282741736,
+              -2.913096695226438,
+              -2.95593635250918
+            ],
+            "viewBox": [
+              -4,
+              -3.7,
+              41,
+              34.3
+            ],
+            "outputSize": [
+              1640,
+              1372
+            ],
+            "observedDepthM": 28.531211750305996,
+            "depthResidualM": -0.018788249694004833,
+            "method": "Parcel width and northwest border aligned; original pixels unchanged; no independent x/y scaling",
+            "sourceSha256": "a250eddb663f0a6fff1be74f7349ff8002b898e7de1d388cdac5ec16129ce42a"
+          },
+          "details": [
+            "مجلس رجال ومجلس نساء",
+            "معيشة عائلية ومنطقتا طعام",
+            "فناء داخلي وبهو",
+            "مطبخ وخدمات ومصعد وسلالم"
+          ]
+        },
+        {
+          "id": "first",
+          "name": "الدور الأول",
+          "image": "assets/plans-new-v15/nb-first.png",
+          "registeredImage": "assets/plans-new-v15/nb-first-registered.svg",
+          "sourceImageName": "codex-clipboard-ceb80479-f7f4-4c6d-9bdb-c3dd341944be.png",
+          "imageSource": "صور النماذج الجديدة المقدمة من المستخدم، نوفمبر 2026",
+          "registration": {
+            "kind": "uniform-parcel-border-registration",
+            "displayOnly": true,
+            "sourceImageSize": [
+              924,
+              761
+            ],
+            "sourceParcelBoundsPx": [
+              74,
+              70,
+              891,
+              736
+            ],
+            "sourceParcelCornersPx": [
+              [
+                74,
+                70
+              ],
+              [
+                891,
+                70
+              ],
+              [
+                891,
+                736
+              ],
+              [
+                74,
+                736
+              ]
+            ],
+            "referenceLandDimensionsM": [
+              35,
+              28.55
+            ],
+            "uniformMetresPerPixel": 0.042839657282741736,
+            "matrix": [
+              0.042839657282741736,
+              0,
+              0,
+              0.042839657282741736,
+              -3.1701346389228884,
+              -2.9987760097919214
+            ],
+            "viewBox": [
+              -4,
+              -3.7,
+              41,
+              34.3
+            ],
+            "outputSize": [
+              1640,
+              1372
+            ],
+            "observedDepthM": 28.531211750305996,
+            "depthResidualM": -0.018788249694004833,
+            "method": "Parcel width and northwest border aligned; original pixels unchanged; no independent x/y scaling",
+            "sourceSha256": "9a09e7e26228a88127ed2979fb1ea8a6b9b5f52d92470d1b6250b38f5b4a3508"
+          },
+          "details": [
+            "أجنحة نوم وغرف ملابس ودورات مياه",
+            "معيشة ومكتب",
+            "إطلالة على الفناء الداخلي",
+            "مصعد وسلالم"
+          ]
+        },
+        {
+          "id": "roof",
+          "name": "الدور الملحق",
+          "image": "assets/plans-new-v15/nb-roof.png",
+          "registeredImage": "assets/plans-new-v15/nb-roof-registered.svg",
+          "sourceImageName": "codex-clipboard-c538e23b-c09c-4d20-8705-579c8e0e3dd8.png",
+          "imageSource": "صور النماذج الجديدة المقدمة من المستخدم، نوفمبر 2026",
+          "registration": {
+            "kind": "uniform-parcel-border-registration",
+            "displayOnly": true,
+            "sourceImageSize": [
+              917,
+              754
+            ],
+            "sourceParcelBoundsPx": [
+              66,
+              61,
+              883,
+              727
+            ],
+            "sourceParcelCornersPx": [
+              [
+                66,
+                61
+              ],
+              [
+                883,
+                61
+              ],
+              [
+                883,
+                727
+              ],
+              [
+                66,
+                727
+              ]
+            ],
+            "referenceLandDimensionsM": [
+              35,
+              28.55
+            ],
+            "uniformMetresPerPixel": 0.042839657282741736,
+            "matrix": [
+              0.042839657282741736,
+              0,
+              0,
+              0.042839657282741736,
+              -2.8274173806609544,
+              -2.613219094247246
+            ],
+            "viewBox": [
+              -4,
+              -3.7,
+              41,
+              34.3
+            ],
+            "outputSize": [
+              1640,
+              1372
+            ],
+            "observedDepthM": 28.531211750305996,
+            "depthResidualM": -0.018788249694004833,
+            "method": "Parcel width and northwest border aligned; original pixels unchanged; no independent x/y scaling",
+            "sourceSha256": "bd2d91cbe66f46f088c142be6620975d237aa51833cc86061065ba20cbe77351"
+          },
+          "details": [
+            "صالة رياضية وسبا",
+            "سينما وغرفة ألعاب ومعيشة",
+            "غرفة عاملة وخدمات",
+            "تراسات حول الفناء ومصعد وسلالم"
+          ]
+        },
+        {
+          "id": "site",
+          "name": "الموقع العام",
+          "image": "assets/plans-new-v15/nb-site.png",
+          "registeredImage": "assets/plans-new-v15/nb-site-registered.svg",
+          "sourceImageName": "codex-clipboard-74a460c6-93f2-438b-8f6e-f899a3045a5b.png",
+          "imageSource": "صور النماذج الجديدة المقدمة من المستخدم، نوفمبر 2026",
+          "registration": {
+            "kind": "uniform-parcel-border-registration",
+            "displayOnly": true,
+            "sourceImageSize": [
+              920,
+              761
+            ],
+            "sourceParcelBoundsPx": [
+              75,
+              66,
+              892,
+              732
+            ],
+            "sourceParcelCornersPx": [
+              [
+                75,
+                66
+              ],
+              [
+                892,
+                66
+              ],
+              [
+                892,
+                732
+              ],
+              [
+                75,
+                732
+              ]
+            ],
+            "referenceLandDimensionsM": [
+              35,
+              28.55
+            ],
+            "uniformMetresPerPixel": 0.042839657282741736,
+            "matrix": [
+              0.042839657282741736,
+              0,
+              0,
+              0.042839657282741736,
+              -3.2129742962056302,
+              -2.8274173806609544
+            ],
+            "viewBox": [
+              -4,
+              -3.7,
+              41,
+              34.3
+            ],
+            "outputSize": [
+              1640,
+              1372
+            ],
+            "observedDepthM": 28.531211750305996,
+            "depthResidualM": -0.018788249694004833,
+            "method": "Parcel width and northwest border aligned; original pixels unchanged; no independent x/y scaling",
+            "sourceSha256": "ca5ccbb29dbd78b1265d8030301b464f0ca89aff0ad0a1f4f8fce0f360d3e34d"
+          },
+          "details": [
+            "أرض المثال: 35 × 28.55 م",
+            "تكوين بفناء داخلي ضمن الموقع العام",
+            "مواقف ومساحات خارجية",
+            "حدود المثال مرجعية وتراجع مع الأرض المختارة"
+          ]
+        }
+      ],
+      "referenceOnly": true,
+      "originalPlansUnchanged": true
+    },
+    {
+      "id": "NC",
+      "code": "C",
+      "badge": "C",
+      "name": "النموذج الجديد C",
+      "shape": "قصر مستطيل",
+      "family": "new",
+      "newModel": true,
+      "area": null,
+      "builtArea": null,
+      "areaType": "not-provided",
+      "areaLabel": "إجمالي مسطحات البناء غير مزود",
+      "areaNote": "مخططات مرجعية للشكل على أرض 35 × 28.55م. مستهدف البناء لأقسام A في البلوك الأول 800م² لجميع الأدوار؛ تطابق المخططات مع المستهدف يحتاج مراجعة.",
+      "referenceLandArea": 999.25,
+      "landDimensions": [
+        35,
+        28.55
+      ],
+      "planTone": "light",
+      "monochromePlans": true,
+      "footprintMeasurement": {
+        "dimensionsM": [
+          30,
+          15
+        ],
+        "approximate": true,
+        "kind": "main-building-envelope-read-from-reference-png",
+        "notSurveyData": true,
+        "includesPorchesAndExternalCanopies": false,
+        "requiresEngineeringVerification": true
+      },
+      "floors": [
+        {
+          "id": "ground",
+          "name": "الدور الأرضي",
+          "image": "assets/plans-new-v15/nc-ground.png",
+          "registeredImage": "assets/plans-new-v15/nc-ground-registered.svg",
+          "sourceImageName": "codex-clipboard-fffb8d3a-2961-407d-980c-626ed9e1d87e.png",
+          "imageSource": "صور النماذج الجديدة المقدمة من المستخدم، نوفمبر 2026",
+          "registration": {
+            "kind": "uniform-parcel-border-registration",
+            "displayOnly": true,
+            "sourceImageSize": [
+              900,
+              746
+            ],
+            "sourceParcelBoundsPx": [
+              76,
+              74,
+              893,
+              741
+            ],
+            "sourceParcelCornersPx": [
+              [
+                76,
+                74
+              ],
+              [
+                893,
+                74
+              ],
+              [
+                893,
+                741
+              ],
+              [
+                76,
+                741
+              ]
+            ],
+            "referenceLandDimensionsM": [
+              35,
+              28.55
+            ],
+            "uniformMetresPerPixel": 0.042839657282741736,
+            "matrix": [
+              0.042839657282741736,
+              0,
+              0,
+              0.042839657282741736,
+              -3.255813953488372,
+              -3.1701346389228884
+            ],
+            "viewBox": [
+              -4,
+              -3.7,
+              41,
+              34.3
+            ],
+            "outputSize": [
+              1640,
+              1372
+            ],
+            "observedDepthM": 28.574051407588737,
+            "depthResidualM": 0.02405140758873614,
+            "method": "Parcel width and northwest border aligned; original pixels unchanged; no independent x/y scaling",
+            "sourceSha256": "4bcfe79329d7927716c17ba05896d5b65a5c53e379215f6fdd33805d89f4318c"
+          },
+          "details": [
+            "مجلس رجال ومجلس نساء",
+            "معيشة عائلية ومنطقتا طعام",
+            "مطبخ وخدمات مساندة",
+            "مصعد وسلالم"
+          ]
+        },
+        {
+          "id": "first",
+          "name": "الدور الأول",
+          "image": "assets/plans-new-v15/nc-first.png",
+          "registeredImage": "assets/plans-new-v15/nc-first-registered.svg",
+          "sourceImageName": "codex-clipboard-b4e1c253-9fc8-4f1a-aa98-82a725a70b2c.png",
+          "imageSource": "صور النماذج الجديدة المقدمة من المستخدم، نوفمبر 2026",
+          "registration": {
+            "kind": "uniform-parcel-border-registration",
+            "displayOnly": true,
+            "sourceImageSize": [
+              913,
+              749
+            ],
+            "sourceParcelBoundsPx": [
+              82,
+              71,
+              899,
+              737
+            ],
+            "sourceParcelCornersPx": [
+              [
+                82,
+                71
+              ],
+              [
+                899,
+                71
+              ],
+              [
+                899,
+                737
+              ],
+              [
+                82,
+                737
+              ]
+            ],
+            "referenceLandDimensionsM": [
+              35,
+              28.55
+            ],
+            "uniformMetresPerPixel": 0.042839657282741736,
+            "matrix": [
+              0.042839657282741736,
+              0,
+              0,
+              0.042839657282741736,
+              -3.5128518971848224,
+              -3.0416156670746632
+            ],
+            "viewBox": [
+              -4,
+              -3.7,
+              41,
+              34.3
+            ],
+            "outputSize": [
+              1640,
+              1372
+            ],
+            "observedDepthM": 28.531211750305996,
+            "depthResidualM": -0.018788249694004833,
+            "method": "Parcel width and northwest border aligned; original pixels unchanged; no independent x/y scaling",
+            "sourceSha256": "9046818e36a96f068616efb2266af1c07f300e5ac8098d94476decd7a92f7234"
+          },
+          "details": [
+            "أجنحة نوم وغرف ملابس ودورات مياه",
+            "معيشة عائلية ومكتب",
+            "فراغات مفتوحة على الأسفل",
+            "مصعد وسلالم"
+          ]
+        },
+        {
+          "id": "roof",
+          "name": "الدور الملحق",
+          "image": "assets/plans-new-v15/nc-roof.png",
+          "registeredImage": "assets/plans-new-v15/nc-roof-registered.svg",
+          "sourceImageName": "codex-clipboard-57aca5a0-d7d9-4073-a8b1-6f387c55f769.png",
+          "imageSource": "صور النماذج الجديدة المقدمة من المستخدم، نوفمبر 2026",
+          "registration": {
+            "kind": "uniform-parcel-border-registration",
+            "displayOnly": true,
+            "sourceImageSize": [
+              910,
+              762
+            ],
+            "sourceParcelBoundsPx": [
+              75,
+              73,
+              892,
+              739
+            ],
+            "sourceParcelCornersPx": [
+              [
+                75,
+                73
+              ],
+              [
+                892,
+                73
+              ],
+              [
+                892,
+                739
+              ],
+              [
+                75,
+                739
+              ]
+            ],
+            "referenceLandDimensionsM": [
+              35,
+              28.55
+            ],
+            "uniformMetresPerPixel": 0.042839657282741736,
+            "matrix": [
+              0.042839657282741736,
+              0,
+              0,
+              0.042839657282741736,
+              -3.2129742962056302,
+              -3.1272949816401465
+            ],
+            "viewBox": [
+              -4,
+              -3.7,
+              41,
+              34.3
+            ],
+            "outputSize": [
+              1640,
+              1372
+            ],
+            "observedDepthM": 28.531211750305996,
+            "depthResidualM": -0.018788249694004833,
+            "method": "Parcel width and northwest border aligned; original pixels unchanged; no independent x/y scaling",
+            "sourceSha256": "7505e0b756062fe41095c646707f163e3e6d4560b0a669d9aa4d8e290515f02c"
+          },
+          "details": [
+            "صالة رياضية",
+            "سينما وغرفة ألعاب",
+            "تراسات سطح وخدمات",
+            "مصعد وسلالم"
+          ]
+        },
+        {
+          "id": "site",
+          "name": "الموقع العام",
+          "image": "assets/plans-new-v15/nc-site.png",
+          "registeredImage": "assets/plans-new-v15/nc-site-registered.svg",
+          "sourceImageName": "codex-clipboard-d0ffe5fb-b8a8-4373-9cb9-29054b195b3e.png",
+          "imageSource": "صور النماذج الجديدة المقدمة من المستخدم، نوفمبر 2026",
+          "registration": {
+            "kind": "uniform-parcel-border-registration",
+            "displayOnly": true,
+            "sourceImageSize": [
+              907,
+              755
+            ],
+            "sourceParcelBoundsPx": [
+              75,
+              71,
+              892,
+              738
+            ],
+            "sourceParcelCornersPx": [
+              [
+                75,
+                71
+              ],
+              [
+                892,
+                71
+              ],
+              [
+                892,
+                738
+              ],
+              [
+                75,
+                738
+              ]
+            ],
+            "referenceLandDimensionsM": [
+              35,
+              28.55
+            ],
+            "uniformMetresPerPixel": 0.042839657282741736,
+            "matrix": [
+              0.042839657282741736,
+              0,
+              0,
+              0.042839657282741736,
+              -3.2129742962056302,
+              -3.0416156670746632
+            ],
+            "viewBox": [
+              -4,
+              -3.7,
+              41,
+              34.3
+            ],
+            "outputSize": [
+              1640,
+              1372
+            ],
+            "observedDepthM": 28.574051407588737,
+            "depthResidualM": 0.02405140758873614,
+            "method": "Parcel width and northwest border aligned; original pixels unchanged; no independent x/y scaling",
+            "sourceSha256": "866b75e3013005692e89ec9d0cf749b8ce55adab4412e5b1600aac9bb96a6c5a"
+          },
+          "details": [
+            "أرض المثال: 35 × 28.55 م",
+            "تكوين مستطيل ضمن الموقع العام",
+            "مواقف ومسبح ومساحات خارجية",
+            "حدود المثال مرجعية وتراجع مع الأرض المختارة"
+          ]
+        }
+      ],
+      "referenceOnly": true,
+      "originalPlansUnchanged": true
+    }
+  ],
+  "journey": [
+    {
+      "id": "arrival",
+      "name": "الوصول والحدود",
+      "intro": "من المشهد الخارجي إلى العتبة: مدخل واضح، ومواقف وممرات تنسجم مع واجهة القصر وحدود الخصوصية.",
+      "items": [
+        {
+          "name": "المدخل",
+          "image": "assets/journey/full/element-075.jpeg",
+          "description": "قوس رأسي وكتلة متزنة، يوضحان العلاقة بين المدخل والواجهة.",
+          "sourcePage": 48,
+          "styles": [
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "قوس مرتفع وإطارات وكورنيش بنسب كلاسيكية مبسطة، مع زخرفة محدودة؛ أقرب بصريًا للنيوكلاسيك."
+        },
+        {
+          "name": "المواقف المغطاة",
+          "image": "assets/journey/full/element-083.jpeg",
+          "description": "موقف تحت سقف خشبي ومسار يومي مريح بالقرب من المدخل.",
+          "sourcePage": 50,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "موقف خدمة بسقف خشبي ومعدني؛ وظيفة التظليل ومواد الموقف المحايدة قابلة للتنسيق مع الطرز الثلاثة."
+        },
+        {
+          "name": "البوابة والسور",
+          "image": "assets/journey/full/element-082.jpeg",
+          "description": "بوابة معدنية وزخرفة حجرية تحددان الوصول وحدود الخصوصية.",
+          "sourcePage": 49,
+          "styles": [
+            "classic"
+          ],
+          "shared": false,
+          "styleReason": "بوابة حديدية بزخرفة كثيفة وتيجان وأعمدة حجرية مزخرفة؛ لغة كلاسيكية صريحة."
+        },
+        {
+          "name": "الواجهة والمدخل",
+          "image": "assets/journey/full/element-015.jpeg",
+          "description": "وصول مغطى بإضاءة مسائية، يربط المدخل بواجهة القصر.",
+          "sourcePage": 12,
+          "styles": [
+            "classic"
+          ],
+          "shared": false,
+          "styleReason": "وصول بأعمدة مخددة وتيجان كورنثية وسقف مزخرف وثريا كثيفة؛ حضور كلاسيكي واضح."
+        },
+        {
+          "name": "مواقف السيارات",
+          "image": "assets/journey/full/element-017.jpeg",
+          "description": "مظلة بخطوط معاصرة، مع موقف قريب ومسار وصول واضح.",
+          "sourcePage": 13,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "مظلة موقف بهيكل بسيط وخشب وحجر، دون زخرفة واجهة تفرض طرازًا؛ عنصر خدمة مناسب للثلاثة."
+        },
+        {
+          "name": "الممرات الخارجية",
+          "image": "assets/journey/full/element-018.jpeg",
+          "description": "ممر سيارات تحيط به الخضرة، وعلاقة هادئة مع الحديقة.",
+          "sourcePage": 13,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "ممر ومواقف وزراعة وتبليط بلا هوية معمارية زخرفية حاسمة؛ معالجة الوصول مشتركة."
+        },
+        {
+          "name": "البوابة الرئيسية",
+          "image": "assets/journey/full/element-077.jpeg",
+          "description": "مدخل وخطوط رأسية تعبر عن هوية الواجهة.",
+          "sourcePage": 48,
+          "styles": [
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "أعمدة مستطيلة ملساء وكورنيش هندسي ودرابزين محدود الزخرفة؛ نسب كلاسيكية مبسطة."
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "name": "اللغة المعمارية",
+      "intro": "الكلاسيك والنيوكلاسيك والمودرن، وتفاصيل النسب والأعمدة والأقواس والنوافذ التي تمنح كل لغة حضورها.",
+      "items": [
+        {
+          "name": "الكلاسيك",
+          "image": "assets/journey/full/element-011.jpeg",
+          "description": "تناظر وزخرفة وأعمدة وأقواس بارزة.",
+          "sourcePage": 9,
+          "styles": [
+            "classic"
+          ],
+          "shared": false,
+          "styleReason": "يسميه مصدر الرحلة الكلاسيك في صفحة9؛ وتؤكده الأقواس والإطارات والتيجان المزخرفة."
+        },
+        {
+          "name": "النيوكلاسيك",
+          "image": "assets/journey/full/element-010.jpeg",
+          "description": "نسب كلاسيكية وتفاصيل أكثر هدوءًا.",
+          "sourcePage": 9,
+          "styles": [
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "يسميه مصدر الرحلة النيوكلاسيك في صفحة9؛ كتل منتظمة وتفاصيل كلاسيكية أخف."
+        },
+        {
+          "name": "المودرن",
+          "image": "assets/journey/full/element-009.jpeg",
+          "description": "كتل صريحة، وخطوط أقل، وحضور للمادة.",
+          "sourcePage": 9,
+          "styles": [
+            "modern"
+          ],
+          "shared": false,
+          "styleReason": "يسميه مصدر الرحلة المودرن في صفحة9؛ كتل وخطوط صريحة وتفاصيل محدودة."
+        },
+        {
+          "name": "الأعمدة",
+          "image": "assets/journey/full/element-048.jpeg",
+          "description": "عمود مخدد وتاج كلاسيكي، مع ربط درجة التفصيل بالواجهات والأقواس وبقية الداخل.",
+          "sourcePage": 33,
+          "styles": [
+            "classic"
+          ],
+          "shared": false,
+          "styleReason": "تاج كورنثي منحوت وعمود مخدد وكورنيش كثيف؛ العنصر الكلاسيكي ظاهر في الصورة نفسها."
+        },
+        {
+          "name": "الأقواس",
+          "image": "assets/journey/full/element-050.jpeg",
+          "description": "عمق وإيقاع من الظل والضوء وانفتاح نحو الحديقة.",
+          "sourcePage": 34,
+          "styles": [
+            "modern"
+          ],
+          "shared": false,
+          "styleReason": "أقواس ملساء عميقة وأثاث منخفض ومواد هادئة بلا تيجان أو زخرفة؛ قراءة معاصرة للأقواس."
+        },
+        {
+          "name": "الشبابيك",
+          "image": "assets/journey/full/element-054.jpeg",
+          "description": "من الخارج تضبط النافذة نسب الواجهة، ومن الداخل قد تصبح مكانًا للجلوس.",
+          "sourcePage": 35,
+          "styles": [
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "نافذة مقوسة بإطارات متدرجة بسيطة ومقعد مدمج؛ معالجة نيوكلاسيكية هادئة."
+        },
+        {
+          "name": "قاعدة العمود",
+          "image": "assets/journey/full/element-049.jpeg",
+          "description": "قاعدة بتكوين هادئ، تقرأ مع تاج العمود وتفاصيل الواجهة ضمن لغة واحدة.",
+          "sourcePage": 33,
+          "styles": [
+            "classic",
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "قاعدة عمود مخدد بحلقات كلاسيكية بسيطة، صالحة للكلاسيك وللمعالجة النيوكلاسيكية الأخف."
+        }
+      ]
+    },
+    {
+      "id": "interior",
+      "name": "البهو والحركة",
+      "intro": "بهو وأروقة وشرفات وسلالم ومصعد؛ حركة واضحة تحفظ خصوصية الضيف والعائلة والخدمة.",
+      "items": [
+        {
+          "name": "البهو",
+          "image": "assets/journey/full/element-020.jpeg",
+          "description": "ارتفاع السقف وموضع الإضاءة ووضوح الاتجاه إلى المجلس والمعيشة تمنح الوصول سكينته.",
+          "sourcePage": 15,
+          "styles": [
+            "classic",
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "بهو متناظر بأعمدة كلاسيكية وأقواس وثريا، مع أسطح بيضاء هادئة؛ ينسجم مع المدرستين الكلاسيكيتين."
+        },
+        {
+          "name": "الأروقة",
+          "image": "assets/journey/full/element-021.jpeg",
+          "description": "أروقة تصل أجزاء القصر بإيقاع من الفتحات والضوء.",
+          "sourcePage": 17,
+          "styles": [
+            "classic",
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "رواق بأعمدة وتيجان وأقواس متتابعة؛ طابع كلاسيكي بتنفيذ هادئ يسمح بالنيوكلاسيك."
+        },
+        {
+          "name": "الشرفة الداخلية",
+          "image": "assets/journey/full/element-022.jpeg",
+          "description": "امتداد داخلي يلتف حول البهو ويصل بين الفراغات.",
+          "sourcePage": 17,
+          "styles": [
+            "classic"
+          ],
+          "shared": false,
+          "styleReason": "أقواس وإفريز نباتي بارز ودرابزين ذهبي مزخرف؛ كثافة التفاصيل تجعله كلاسيكيًا."
+        },
+        {
+          "name": "السلم المودرن",
+          "image": "assets/journey/full/element-023.jpeg",
+          "description": "انحناءة صافية وتفاصيل قليلة.",
+          "sourcePage": 18,
+          "styles": [
+            "modern"
+          ],
+          "shared": false,
+          "styleReason": "مصدر الصفحة18 يسميه السلم المودرن؛ الانحناءة والأسطح الصافية تؤكد التصنيف."
+        },
+        {
+          "name": "السلم النيوكلاسيك",
+          "image": "assets/journey/full/element-024.jpeg",
+          "description": "كتلة فاتحة وإيقاع هادئ.",
+          "sourcePage": 18,
+          "styles": [
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "مصدر الصفحة18 يسميه السلم النيوكلاسيك؛ قوالب هادئة ودرابزين رفيع مع رخام متناظر."
+        },
+        {
+          "name": "السلم الكلاسيك",
+          "image": "assets/journey/full/element-025.jpeg",
+          "description": "أقواس وتفاصيل أكثر حضورًا.",
+          "sourcePage": 18,
+          "styles": [
+            "classic"
+          ],
+          "shared": false,
+          "styleReason": "مصدر الصفحة18 يسميه السلم الكلاسيك؛ أقواس وزخرفة وحضور قصري كثيف."
+        },
+        {
+          "name": "المصعد",
+          "image": "assets/journey/full/element-026.jpeg",
+          "description": "مدخل المصعد يواصل لغة الخشب والخطوط الهادئة؛ يحدد النموذج المعتمد الموضع والمواصفات.",
+          "sourcePage": 19,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "مدخل مصعد خدمي بكسوة خشبية محايدة وإضاءة بسيطة؛ يمكن دمجه مع لغة الداخل لأي من الطرز الثلاثة."
+        },
+        {
+          "name": "إضاءة درجات السلم",
+          "image": "assets/journey/full/element-091.jpeg",
+          "description": "درجات وإضاءة جانبية تبرز مسار الصعود وتنسجم مع مواد الداخل.",
+          "sourcePage": 53,
+          "styles": [
+            "modern"
+          ],
+          "shared": false,
+          "styleReason": "درج بانحناءة خشبية ودرابزين مدمج وإضاءة خطية، دون عناصر تقليدية؛ مشهد مودرن واضح."
+        },
+        {
+          "name": "المصعد ضمن إطار كلاسيكي",
+          "image": "assets/journey/full/element-027.jpeg",
+          "description": "إطار كلاسيكي حول مدخل المصعد؛ يحدد النموذج المعتمد الموضع والمواصفات.",
+          "sourcePage": 19,
+          "styles": [
+            "classic",
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "مصعد محاط بإطارات خشبية ولوحات مذهبة وإضاءة تقليدية؛ مناسب للكلاسيك والنيوكلاسيك دون المودرن."
+        }
+      ]
+    },
+    {
+      "id": "hosting",
+      "name": "المجالس والحياة العائلية",
+      "intro": "المجلس والمعيشة والطعام والمطبخ، في علاقة متكاملة تجمع الأسرة وتدعم ضيافتها.",
+      "items": [
+        {
+          "name": "المجلس",
+          "image": "assets/journey/full/element-029.jpeg",
+          "description": "جلسة رحبة وإطلالة على الخارج وتفاصيل تمنح اللقاء دفئه، مع الحفاظ على خصوصية العائلة.",
+          "sourcePage": 21,
+          "styles": [
+            "classic"
+          ],
+          "shared": false,
+          "styleReason": "مجلس بثريات وزخارف جبسية وأثاث مزخرف وسجادة مركزية كثيفة؛ لغة كلاسيكية واضحة."
+        },
+        {
+          "name": "غرفة الطعام",
+          "image": "assets/journey/full/element-030.jpeg",
+          "description": "توازن بين رحابة الجلسة وحركة الخدمة وحضور الإضاءة فوق المائدة.",
+          "sourcePage": 22,
+          "styles": [
+            "classic",
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "غرفة طعام بثريات وأقواس وقوالب كلاسيكية مع أثاث هادئ نسبيًا؛ تقبل الكلاسيك والنيوكلاسيك."
+        },
+        {
+          "name": "المطبخ",
+          "image": "assets/journey/full/element-031.jpeg",
+          "description": "منطقة تحضير واضحة وتخزين منظم وجزيرة تجمع العمل والجلوس.",
+          "sourcePage": 23,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "مطبخ وظيفي بخزائن مستقيمة وجزيرة خشبية وحجر هادئ؛ مشهد خدمة غير ملزم بزخرفة طراز بعينه."
+        },
+        {
+          "name": "جزيرة المطبخ",
+          "image": "assets/journey/full/element-032.jpeg",
+          "description": "جزيرة وخامات فاتحة تتكامل مع منطقة التحضير وامتداد التخزين.",
+          "sourcePage": 23,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "تفصيل جزيرة المطبخ والتخزين بخامات محايدة وخطوط بسيطة؛ تجهيز خدمي قابل للتنسيق مع الطرز الثلاثة."
+        },
+        {
+          "name": "المعيشة العائلية",
+          "image": "assets/journey/full/element-028.jpeg",
+          "description": "مساحة لحديث العائلة اليومي، تتكامل فيها الجلسة والإضاءة وهدوء المواد.",
+          "sourcePage": 20,
+          "styles": [
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "إطارات جدارية وباب مقسم مع وحدة تلفاز وخطوط معاصرة؛ مزج نيوكلاسيكي واضح."
+        }
+      ]
+    },
+    {
+      "id": "private",
+      "name": "الأجنحة والعناية",
+      "intro": "أجنحة النوم وغرف الملابس ومناطق العناية، بخامات وإضاءة وتفاصيل تمنح الداخل هدوءه.",
+      "items": [
+        {
+          "name": "جناح النوم",
+          "image": "assets/journey/full/element-035.jpeg",
+          "description": "توازن معاصر في الألوان والتفاصيل، والهدوء أساس التجربة.",
+          "sourcePage": 25,
+          "styles": [
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "إطارات جدار ووردة سقفية مع سرير وأثاث مبسط؛ نيوكلاسيك معاصر، رغم وصفه العام كتوازن معاصر."
+        },
+        {
+          "name": "جناح بإطارات هادئة",
+          "image": "assets/journey/full/element-034.jpeg",
+          "description": "تكوين كلاسيكي حول منطقة النوم.",
+          "sourcePage": 25,
+          "styles": [
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "غرفة نوم بتقسيمات وإطارات رقيقة وخزائن وأثاث حديث؛ هدوء التفاصيل أقرب للنيوكلاسيك من الكلاسيك المزخرف."
+        },
+        {
+          "name": "منطقة العناية",
+          "image": "assets/journey/full/element-036.jpeg",
+          "description": "مغسلة بتكوين معاصر وخطوط صريحة.",
+          "sourcePage": 26,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "لقطة تفصيلية لمغسلة حجرية وخلاط معدني دون سياق زخرفي حاسم؛ مواد وتجهيزات عناية مشتركة."
+        },
+        {
+          "name": "مغاسل بإطارات متناظرة",
+          "image": "assets/journey/full/element-037.jpeg",
+          "description": "مغسلتان ضمن تكوين كلاسيكي بإطارات ومرايا.",
+          "sourcePage": 26,
+          "styles": [
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "مغاسل متناظرة وإطارات حائط بسيطة وإنارة حديثة؛ معالجة نيوكلاسيكية هادئة."
+        },
+        {
+          "name": "الخامات الحجرية",
+          "image": "assets/journey/full/element-038.jpeg",
+          "description": "عروق حجرية واضحة وإضاءة ناعمة. تنسق العينات الفعلية اللون والعروق مع بقية الفراغ.",
+          "sourcePage": 27,
+          "styles": [
+            "classic",
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "تظهر في الصورة مرآة وإطارات بزخارف نباتية كلاسيكية، مع كتلة حجرية مبسطة؛ لا يصنفها اسم الخامات كمودرن."
+        },
+        {
+          "name": "غرفة الملابس",
+          "image": "assets/journey/full/element-099.png",
+          "description": "امتداد جناح النوم نحو غرفة الملابس.",
+          "sourcePage": 55,
+          "styles": [
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "خزائن ملابس بإطارات وقوالب وتفاصيل معدنية هادئة؛ طابع نيوكلاسيكي."
+        },
+        {
+          "name": "حوض الاستحمام",
+          "image": "assets/journey/full/element-102.jpeg",
+          "description": "حوض استحمام وكسوة حجرية، ضمن توزيع منظم لمنطقة العناية.",
+          "sourcePage": 56,
+          "styles": [
+            "modern"
+          ],
+          "shared": false,
+          "styleReason": "حوض حجري منحوت وخلاطات جدارية وأسطح زجاجية مخددة بخطوط صافية؛ مودرن."
+        },
+        {
+          "name": "المغسلة والمرآة",
+          "image": "assets/journey/full/element-103.jpeg",
+          "description": "منطقة عناية تجمع المغسلة والمرآة والتخزين ضمن تكوين واحد.",
+          "sourcePage": 57,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "لقطة تجهيز مغسلة وخلاط ومرآة بمعدن محايد، لا تعرض تكوين غرفة ذي زخرفة طراز محدد؛ تفصيل عناية مشترك."
+        },
+        {
+          "name": "الخلاطات والتشطيبات المعدنية",
+          "image": "assets/journey/full/element-104.jpeg",
+          "description": "تفصيل خلاط وتشطيب معدني يظهر أثر الملمس واللون في منطقة العناية.",
+          "sourcePage": 57,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "لقطة قريبة لتشطيب خلاط معدني وملمسه؛ تفصيل تجهيز مشترك لا يفرض لغة معمارية."
+        }
+      ]
+    },
+    {
+      "id": "outside",
+      "name": "الحديقة والترفيه",
+      "intro": "الفناء والحديقة والماء والألعاب، بحسب علاقة المبنى بالخارج والمساحة والبرنامج المعتمدين.",
+      "items": [
+        {
+          "name": "الحديقة",
+          "image": "assets/journey/full/element-039.jpeg",
+          "description": "جلسة في الحديقة وضوء يتغير مع الوقت.",
+          "sourcePage": 28,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "موضوع الصورة تنسيق حديقة وماء وزراعة ومقاعد بمواد محايدة؛ لا تعتمد الفكرة على زخرفة واجهة محددة."
+        },
+        {
+          "name": "العناصر المائية",
+          "image": "assets/journey/full/element-040.jpeg",
+          "description": "ماء متدرج وتفاصيل حجرية تربط الماء بالمشهد الخارجي.",
+          "sourcePage": 29,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "عنصر ماء هندسي بحجر محايد ونوافير، قابل للدمج في تصميم الخارج لدى الطرز الثلاثة."
+        },
+        {
+          "name": "الماء والخضرة",
+          "image": "assets/journey/full/element-041.jpeg",
+          "description": "عنصر مائي مرتبط بالحديقة.",
+          "sourcePage": 29,
+          "styles": [
+            "modern"
+          ],
+          "shared": false,
+          "styleReason": "ماء وحديقة مرتبطان بكتل مربعة وبرجولة مستطيلة وخطوط شديدة التبسيط؛ مشهد مودرن."
+        },
+        {
+          "name": "ركن البلياردو",
+          "image": "assets/journey/full/element-044.jpeg",
+          "description": "ركن للألعاب واللقاءات القريبة، بخامات وإضاءة تنسجمان مع الداخل.",
+          "sourcePage": 30,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "ركن بلياردو وظيفي بمواد خشبية وأثاث محايد؛ تجهيز ترفيهي قابل للإدراج مع أي من الطرز الثلاثة."
+        },
+        {
+          "name": "الفناء الداخلي",
+          "image": "assets/journey/full/element-001.jpeg",
+          "description": "فناء تتصل به الأروقة والفراغات، وتلتقي حوله الإضاءة والظل والماء في هذا المرجع الإلهامي.",
+          "sourcePage": 1,
+          "styles": [
+            "neoclassic",
+            "modern"
+          ],
+          "shared": false,
+          "styleReason": "فناء متناظر بأقواس ملساء ومواد هادئة دون زخرفة؛ ينتمي للمنطقة المشتركة بين النيوكلاسيك المبسط والمعاصر."
+        }
+      ]
+    },
+    {
+      "id": "details",
+      "name": "المواد والضوء والتفاصيل",
+      "intro": "من الباب والمقبض إلى الجدار والسقف والضوء والأرضية والنسيج؛ تفاصيل متناسقة في تكوين واحد.",
+      "items": [
+        {
+          "name": "الأبواب",
+          "image": "assets/journey/full/element-055.jpeg",
+          "description": "يتكامل الإطار وتقسيم سطح الباب وتشطيب المعدن في تفصيل واحد.",
+          "sourcePage": 36,
+          "styles": [
+            "classic",
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "باب مقسم وإطار وكورنيش كلاسيكي مع ألوان وخطوط هادئة؛ يصلح للكلاسيك والنيوكلاسيك."
+        },
+        {
+          "name": "مقابض الأبواب",
+          "image": "assets/journey/full/element-056.jpeg",
+          "description": "تفصيل تراه وتلمسه كل يوم.",
+          "sourcePage": 36,
+          "styles": [
+            "neoclassic",
+            "modern"
+          ],
+          "shared": false,
+          "styleReason": "مقبض هندسي بسيط على باب بإطارات رقيقة؛ مناسب للنيوكلاسيك المعاصر والمودرن."
+        },
+        {
+          "name": "الجدران",
+          "image": "assets/journey/full/element-057.jpeg",
+          "description": "إطارات هادئة وتفاصيل تمنح الفراغ شخصيته، مع مساحات هادئة تحافظ على التوازن.",
+          "sourcePage": 37,
+          "styles": [
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "إطارات جدارية مستطيلة هادئة مع سقف بسيط؛ نيوكلاسيك دون زخرفة كلاسيكية كثيفة."
+        },
+        {
+          "name": "الأسقف",
+          "image": "assets/journey/full/element-059.jpeg",
+          "description": "يتغير حضور السقف من تدرج بسيط إلى زخرفة كثيفة بحسب الطراز.",
+          "sourcePage": 38,
+          "styles": [
+            "classic",
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "كرنيش بأسنان متتابعة وقوالب كلاسيكية، بنسب يمكن تهدئتها داخل النيوكلاسيك."
+        },
+        {
+          "name": "الإنارة الجدارية",
+          "image": "assets/journey/full/element-061.png",
+          "description": "ضوء دافئ يكمل حضور المادة.",
+          "sourcePage": 39,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "وحدة إنارة جدارية نحتية بكُرات مضيئة ومعدن دافئ؛ ملحق ضوئي قابل للتنسيق داخل الطرز الثلاثة."
+        },
+        {
+          "name": "الثريات",
+          "image": "assets/journey/full/element-065.jpeg",
+          "description": "ينسجم حجم الثريا وارتفاعها مع الفراغ والأثاث.",
+          "sourcePage": 40,
+          "styles": [
+            "classic",
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "ثريا كريستال ووردة سقفية مزخرفة في غرفة فاتحة ذات إطارات كلاسيكية؛ مناسبة للمدرستين."
+        },
+        {
+          "name": "الأرضيات",
+          "image": "assets/journey/full/element-066.jpeg",
+          "description": "تراعي الزخرفة وحدودها موضع الأثاث ومسار الحركة.",
+          "sourcePage": 41,
+          "styles": [
+            "classic",
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "زخرفة أرضية مركزية رخامية مع تناظر وإطار؛ تفصيل كلاسيكي يمكن توظيفه في النيوكلاسيك."
+        },
+        {
+          "name": "السجاد",
+          "image": "assets/journey/full/element-068.jpeg",
+          "description": "ملمس الطبقات والنسيج يمنح الداخل دفئه.",
+          "sourcePage": 42,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "لقطة نسيج سجاد محايد فقط؛ المادة والملمس مشتركان ولا يفرضان طراز الغرفة."
+        },
+        {
+          "name": "الزخارف",
+          "image": "assets/journey/full/element-071.jpeg",
+          "description": "يحدد موضع الزخرفة تكرار الوحدة ومساحة الجدار وعلاقتها بالأثاث.",
+          "sourcePage": 43,
+          "styles": [
+            "classic"
+          ],
+          "shared": false,
+          "styleReason": "زخرفة نباتية بارزة ملتفة وتفصيل نحتي كثيف؛ كلاسيك صريح."
+        },
+        {
+          "name": "الكرانيش",
+          "image": "assets/journey/full/element-125.jpeg",
+          "description": "تفصيل كرنيش بأسنان متتابعة عند التقاء الأسقف والجدران.",
+          "sourcePage": 66,
+          "styles": [
+            "classic"
+          ],
+          "shared": false,
+          "styleReason": "كرنيش بأسنان وكوابيل وتيجان صغيرة منحوتة بكثافة؛ تفصيل كلاسيكي بارز."
+        },
+        {
+          "name": "تفصيل المقبض المعدني",
+          "image": "assets/journey/full/element-114.jpeg",
+          "description": "مقبض مخدد يظهر ملمس المعدن وتفصيل نقاط الالتقاء.",
+          "sourcePage": 62,
+          "styles": [
+            "classic",
+            "neoclassic",
+            "modern"
+          ],
+          "shared": true,
+          "styleReason": "تفصيل معدن ومقبض مخدد بخلفية محايدة؛ ملمس وتجهيز مشترك بين الطرز الثلاثة."
+        },
+        {
+          "name": "الكسوة والإطارات الرأسية",
+          "image": "assets/journey/full/element-122.jpeg",
+          "description": "إيقاع رأسي في الكسوة وإطارات الجدار يضيف عمقًا من دون ازدحام.",
+          "sourcePage": 65,
+          "styles": [
+            "neoclassic"
+          ],
+          "shared": false,
+          "styleReason": "إطار جداري مستطيل وتخديد رأسي بألوان هادئة؛ نيوكلاسيك مبسط."
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "name": "الأنظمة الأساسية",
+      "description": "تكييف وكهرباء ومياه وسلامة، تنسقها المخططات والمواصفات قبل إغلاق الأعمال.",
+      "sourcePage": 44
+    },
+    {
+      "name": "التحكم والتجهيزات الخاصة",
+      "description": "تراجع حلول التحكم والتجهيزات الخاصة بحسب الحاجة وقابلية التنفيذ والنطاق المعتمد.",
+      "sourcePage": 44
+    },
+    {
+      "name": "التصميم الداخلي والتأثيث",
+      "description": "خدمة التصميم الداخلي والأثاث والأجهزة ضمن بنود ومواصفات محددة في الاتفاق.",
+      "sourcePage": 44
+    },
+    {
+      "name": "التسليم والتشغيل",
+      "description": "مراجعة الأعمال وتسليم المفاتيح والوثائق وتعليمات التشغيل والضمانات المشمولة بالعقد.",
+      "sourcePage": 44
+    },
+    {
+      "name": "الخصوصية ومسارات الحركة",
+      "description": "توضح المخططات مسار الضيف نحو الاستقبال والمجلس والطعام، ومسار العائلة نحو المعيشة والأجنحة، وحركة الخدمة نحو التحضير والتخزين.",
+      "sourcePage": 16
+    },
+    {
+      "name": "اللياقة والترفيه",
+      "description": "اللياقة والسينما والسبا والمسبح تدرس بحسب النموذج والمساحة المتاحة؛ يثبت التصميم والعرض الخاص وجود كل مرفق وتجهيزاته.",
+      "sourcePage": 31
+    },
+    {
+      "name": "الأرض والتملك",
+      "description": "استعراض القطع وتأكيد التوفر، ثم اختيار الأرض واستكمال إجراءات شرائها وفق المستندات المعتمدة.",
+      "sourcePage": 46
+    },
+    {
+      "name": "المخططات والمواصفات",
+      "description": "تراجع ملاءمة النموذج والطراز، ثم توثق المخططات والمواصفات ونطاق الأعمال قبل التنفيذ.",
+      "sourcePage": 46
+    },
+    {
+      "name": "المتابعة والتنفيذ",
+      "description": "توضح متابعة المشروع مرحلة العمل والقرار المطلوب. تراجع الأعمال قبل التسليم، وتدرس آثار أي تعديل ويعتمد قبل تنفيذه.",
+      "sourcePage": 46
+    }
+  ],
+  "contact": {
+    "phone": "920033936",
+    "email": "sales@ehya.sa",
+    "website": "https://ehya.sa",
+    "sourcePage": 73
+  },
+  "extras": {
+    "courtyard": "assets/journey/courtyard.jpg",
+    "projectAerial": "assets/journey/project-aerial.jpg",
+    "projectPanorama": "assets/journey/project-panorama.jpg"
+  },
+  "sources": {
+    "surveyPdf": "assets/survey-brochure.pdf",
+    "journeyNotice": "صور مرجعية من رحلة القصر. تحدد المخططات والمواصفات المعتمدة تفاصيل التنفيذ.",
+    "journeyItemCount": 54,
+    "journeyCoverage": "مواضيع الرحلة المعمارية والداخلية والخارجية والتفاصيل والخدمات، مع استبعاد النماذج القديمة والتخصيص التفصيلي والصور الإعلانية غير المناسبة."
+  },
+  "version": 18,
+  "journeyStyleClassification": {
+    "source": "مراجعة بصرية لصور رحلة القصر",
+    "shared": 15,
+    "counts": {
+      "classic": 34,
+      "neoclassic": 39,
+      "modern": 23
+    }
+  },
+  "stylePortraitFrames": {
+    "source": "User reference Untitled-1.png; original palace pixels retained",
+    "dimensions": [
+      3004,
+      2177
+    ],
+    "classic": [
+      1934,
+      597,
+      741,
+      1257
+    ],
+    "neoclassic": [
+      1098,
+      597,
+      741,
+      1257
+    ],
+    "modern": [
+      273,
+      597,
+      741,
+      1257
+    ]
+  },
+  "newPlanFamily": {
+    "ids": [
+      "NA",
+      "NB",
+      "NC"
+    ],
+    "referenceLandAreaSqm": 999.25,
+    "landDimensionsM": [
+      35,
+      28.55
+    ],
+    "builtAreasProvided": false,
+    "registrationViewBox": [
+      -4,
+      -3.7,
+      41,
+      34.3
+    ],
+    "registrationOutputSize": [
+      1640,
+      1372
+    ],
+    "sourceImageCount": 12,
+    "sourcePixelsUnchanged": true
+  },
+  "newModelDisplayPolicy": {
+    "kind": "schematic-setback-envelope",
+    "ownerRequested": true,
+    "originalPlansUnchanged": true,
+    "neighborSetbackM": 2,
+    "mainStreetSetbackM": 6,
+    "otherStreetSetbacks": "existing-street-specific-rules",
+    "oldModels": "unchanged"
+  },
+  "block1DimensionPolicy": {
+    "basis": "user-pdf-table",
+    "sourceFileName": "احياء القصور -الرخاء3.pdf",
+    "sourcePage": 1,
+    "areaControlsSubdivision": true,
+    "dimensionsAreSourceValues": true,
+    "minimumSectionAAreaSqm": 1000,
+    "sectionAAlwaysLarger": true,
+    "sourceRegisteredAreasPreserved": true,
+    "masterplanDisplayIsSurvey": false,
+    "builtAreaBasis": "total-all-floors",
+    "builtAreaStatus": "design-target",
+    "sectionATargetBuiltAreaSqm": 800,
+    "sectionBTargetBuiltAreaSqm": 500,
+    "mergedBuiltAreaSqm": null
+  }
+}
